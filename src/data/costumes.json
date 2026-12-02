@@ -3458,14 +3458,42 @@
 		"name": "Pure Santa",
 		"charName": "Sacred Justia",
 		"damageType": "Physical",
-		"element": "Light"
+		"element": "Light",
+		"ratingFH": 3,
+		"ratingGR": 3,
+		"ratingLN": 1,
+		"ratingMW": 1,
+		"ratingGC": 1,
+		"ratingGB": 2,
+        "breakpoints": [
+            {
+                "upgrade": 1,
+                "desc": "SP cost -1"
+            },
+            {
+                "upgrade": 3,
+                "desc": "Buff durations 4 → 6 turns"
+            }
+        ]
 	},
 	{
 		"id": 999992,
 		"name": "Miracle Santa",
 		"charName": "Mamonir",
 		"damageType": "Magical",
-		"element": "Water"
+		"element": "Water",
+		"ratingFH": 3,
+		"ratingGR": 3,
+		"ratingLN": 3,
+		"ratingMW": 3,
+		"ratingGC": 4,
+		"ratingGB": 3,
+        "breakpoints": [
+            {
+                "upgrade": 1,
+                "desc": "SP cost -1"
+            }
+        ]
 	},
 	{
 		"id": 999993,
