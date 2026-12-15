@@ -3394,7 +3394,7 @@
 		"damageType": "Magical",
 		"element": "Darkness",
 		"ratingFH": 3,
-		"ratingGR": 3,
+		"ratingGR": 2,
 		"ratingLN": 1,
 		"ratingMW": 1,
 		"ratingGC": 2,
@@ -3488,7 +3488,19 @@
 		"name": "Dominant Santa",
 		"charName": "Valze",
 		"damageType": "Magical",
-		"element": "Darkness"
+		"element": "Darkness",
+		"ratingFH": 3,
+		"ratingGR": 2,
+		"ratingLN": 1,
+		"ratingMW": 2,
+		"ratingGC": 2,
+		"ratingGB": 1,
+        "breakpoints": [
+            {
+                "upgrade": 1,
+                "desc": "SP cost -1"
+            }
+        ]
 	},
 	{
 		"id": 999994,
