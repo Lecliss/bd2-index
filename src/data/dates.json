@@ -1,52 +1,6 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-15",
   "entries": [
-    {
-        "type": "banner",
-        "costumeId": 4002,
-        "isRerun": true,
-        "isLimited": true,
-        "startDate": "2026-11-19",
-        "endDate": "2026-12-17"
-    },
-    {
-        "type": "banner",
-        "costumeId": 61103,
-        "isRerun": true,
-        "isLimited": false,
-        "startDate": "2026-11-19",
-        "endDate": "2026-12-17"
-    },
-    {
-        "type": "powder",
-        "costumeId": 68001,
-        "startDate": "2026-12-03",
-        "endDate": "2026-12-17"
-    },
-    {
-        "type": "powder",
-        "costumeId": 1207,
-        "startDate": "2026-12-03",
-        "endDate": "2026-12-17"
-    },
-    {
-        "type": "powder",
-        "costumeId": 67203,
-        "startDate": "2026-12-03",
-        "endDate": "2026-12-17"
-    },
-    {
-        "type": "powder",
-        "costumeId": 3201,
-        "startDate": "2026-12-03",
-        "endDate": "2026-12-17"
-    },
-    {
-        "type": "powder",
-        "costumeId": 67503,
-        "startDate": "2026-12-03",
-        "endDate": "2026-12-17"
-    },
     {
         "type": "banner",
         "costumeId": 3502,
@@ -54,22 +8,6 @@
         "isLimited": true,
         "startDate": "2026-12-03",
         "endDate": "2026-12-31"
-    },
-    {
-        "type": "banner",
-        "costumeId": 67804,
-        "isRerun": false,
-        "isLimited": false,
-        "startDate": "2026-12-03",
-        "endDate": "2026-12-17"
-    },
-    {
-        "type": "banner",
-        "costumeId": 3501,
-        "isRerun": true,
-        "isLimited": false,
-        "startDate": "2026-12-03",
-        "endDate": "2026-12-17"
     },
     {
         "type": "banner",
@@ -105,27 +43,11 @@
     },
     {
         "type": "banner",
-        "costumeId": 706,
-        "isRerun": true,
-        "isLimited": true,
-        "startDate": "2026-12-03",
-        "endDate": "2026-12-10"
-    },
-    {
-        "type": "banner",
         "costumeId": 68002,
         "isRerun": false,
         "isLimited": false,
         "startDate": "2026-12-17",
         "endDate": "2027-01-14"
-    },
-    {
-        "type": "banner",
-        "costumeId": 60403,
-        "isRerun": true,
-        "isLimited": true,
-        "startDate": "2026-12-10",
-        "endDate": "2026-12-17"
     },
     {
         "type": "banner",
@@ -153,12 +75,6 @@
     },
     {
         "type": "powder",
-        "costumeId": 61103,
-        "startDate": "2026-12-17",
-        "endDate": "2026-12-31"
-    },
-    {
-        "type": "powder",
         "costumeId": 67804,
         "startDate": "2026-12-17",
         "endDate": "2026-12-31"
@@ -166,6 +82,18 @@
     {
         "type": "powder",
         "costumeId": 3501,
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-31"
+    },
+    {
+        "type": "powder",
+        "costumeId": 4201,
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-31"
+    },
+    {
+        "type": "powder",
+        "costumeId": 3901,
         "startDate": "2026-12-17",
         "endDate": "2026-12-31"
     },
@@ -190,12 +118,6 @@
     {
         "type": "powder",
         "costumeId": 65103,
-        "startDate": "2026-12-31",
-        "endDate": "2027-01-14"
-    },
-    {
-        "type": "powder",
-        "costumeId": 604,
         "startDate": "2026-12-31",
         "endDate": "2027-01-14"
     },
