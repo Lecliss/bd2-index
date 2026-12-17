@@ -1,5 +1,6 @@
 import { useState } from "react"
 import { Box, Button, Dialog, DialogActions, DialogContent, DialogTitle, IconButton, Stack, Typography } from "@mui/material"
+import HistoryIcon from "@mui/icons-material/History"
 
 import imgRankA from "../assets/icon/rank_a.png"
 import imgRankB from "../assets/icon/rank_b.png"
@@ -17,6 +18,13 @@ import imgElementWater from "../assets/icon/element_water.png"
 import imgElementWind from "../assets/icon/element_wind.png"
 import imgTypeMagical from "../assets/icon/type_magical.png"
 import imgTypePhysical from "../assets/icon/type_physical.png"
+import imgCharacterPass from "../assets/icon/scroll.png"
+import imgGoldenThread from "../assets/icon/goldenthread.png"
+import imgPowderOfHope from "../assets/icon/powder.png"
+import imgBanner from "../assets/icon/drawticket.png"
+import imgMirrorWars from "../assets/icon/medal.png"
+import imgCustom from "../assets/icon/slime.png"
+import history from "../data/history.json"
 import { getAverageCostumeRating, getRatingDescription, getRatingTier, ratingCategories } from "../utils/costumeRatings"
 
 const fullCostumeImages = import.meta.glob("../assets/full/Costume_*.png", {
@@ -60,8 +68,31 @@ const upgradeImages = {
   5: imgUpgrade5,
 }
 
+const availabilityTypes = {
+  characterPass: { label: "Character Pass", icon: imgCharacterPass, color: "#ffffff" },
+  goldenThread: { label: "Golden Thread Shop", icon: imgGoldenThread, color: "#facc15" },
+  powderOfHope: { label: "Powder of Hope Shop", icon: imgPowderOfHope, color: "#38bdf8" },
+  banner: { label: "Pick-Up Banner", icon: imgBanner, color: "#fb7185" },
+  mirrorWars: { label: "Mirror Wars Shop", icon: imgMirrorWars, color: "#fb923c" },
+  custom: { label: "Special", icon: imgCustom, color: "#ffffff" },
+}
+
+const formatHistoryDate = (date) => {
+  if (!date) {
+    return "Always"
+  }
+
+  return new Intl.DateTimeFormat("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(`${date}T00:00:00Z`))
+}
+
 export const CostumeDetailsDialog = ({ costume, onClose, actionLabel = "pull" }) => {
   const [selectedRating, setSelectedRating] = useState(null)
+  const [availabilityOpen, setAvailabilityOpen] = useState(false)
 
   if (!costume) {
     return null
@@ -69,21 +100,43 @@ export const CostumeDetailsDialog = ({ costume, onClose, actionLabel = "pull" })
 
   const imagePath = `../assets/full/Costume_${String(costume.id).padStart(6, "0")}.png`
   const fullImage = fullCostumeImages[imagePath]
-  const averageRating = getAverageCostumeRating(costume)
   const averageRatingPve = getAverageCostumeRating(costume, "pve")
   const averageRatingPvp = getAverageCostumeRating(costume, "pvp")
   const wikiLink = `https://browndust2.miraheze.org/wiki/${costume.charName}/${costume.name.replaceAll(" ", "_")}`
+  const availabilityHistory = history
+    .filter(({ costumeId }) => costumeId === costume.id)
+    .sort((a, b) => {
+      if (!a.startDate && !b.startDate) return 0
+      if (!a.startDate) return 1
+      if (!b.startDate) return -1
+      return b.startDate.localeCompare(a.startDate)
+    })
+  const handleClose = () => {
+    setAvailabilityOpen(false)
+    onClose()
+  }
 
   return (
     <Dialog
       open
-      onClose={onClose}
+      onClose={handleClose}
       maxWidth="md"
       fullWidth
       aria-labelledby="costume-details-title"
     >
-      <DialogTitle id="costume-details-title">
-        {costume.name} {costume.charName}
+      <DialogTitle
+        id="costume-details-title"
+        sx={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 2 }}
+      >
+        <span>{costume.name} {costume.charName}</span>
+        <Button
+          startIcon={<HistoryIcon />}
+          onClick={() => setAvailabilityOpen(true)}
+          aria-haspopup="dialog"
+          sx={{ flexShrink: 0 }}
+        >
+          Availability
+        </Button>
       </DialogTitle>
       <DialogContent>
         <Stack direction={{ xs: "column", sm: "row" }} spacing={3} sx={{ alignItems: "center" }}>
@@ -142,59 +195,63 @@ export const CostumeDetailsDialog = ({ costume, onClose, actionLabel = "pull" })
             </Stack>
           </Stack>
         </Stack>
-        <Box component="section" aria-labelledby="costume-breakpoints-title" sx={{ mt: 3 }}>
-          <Typography id="costume-breakpoints-title" component="h2" variant="h6" sx={{ mb: 1.25 }}>
-            Notable thresholds
-          </Typography>
-          {costume.breakpoints?.length ? (
-            <Stack spacing={1}>
-              {[...costume.breakpoints]
-                .sort((a, b) => a.upgrade - b.upgrade)
-                .map(({ upgrade, desc }) => (
-                  <Stack
-                    key={`${upgrade}-${desc}`}
-                    direction="row"
-                    spacing={1.5}
-                    sx={{
-                      alignItems: "center",
-                      p: 1.25,
-                      border: "1px solid rgba(192, 198, 220, 0.1)",
-                      borderRadius: 2,
-                      backgroundColor: "rgba(255, 255, 255, 0.018)",
-                    }}
-                  >
-                    {upgradeImages[upgrade] && (
-                      <img
-                        src={upgradeImages[upgrade]}
-                        alt={`Upgrade +${upgrade}`}
-                        style={{ display: "block", width: 36, height: 36, objectFit: "contain", flexShrink: 0 }}
-                      />
-                    )}
-                    <Typography>{desc}</Typography>
-                  </Stack>
-                ))}
-            </Stack>
-          ) : (
-            <Typography color="text.secondary"><b>None</b> (progress is fairly linear through upgrades).</Typography>
-          )}
-        </Box>
+        {!costume?.free &&
+          <Box component="section" aria-labelledby="costume-breakpoints-title" sx={{ mt: 3 }}>
+            <Typography id="costume-breakpoints-title" component="h2" variant="h6" sx={{ mb: 1.25 }}>
+              Notable thresholds
+            </Typography>
+            {costume.breakpoints?.length ? (
+              <Stack spacing={1}>
+                {[...costume.breakpoints]
+                  .sort((a, b) => a.upgrade - b.upgrade)
+                  .map(({ upgrade, desc }) => (
+                    <Stack
+                      key={`${upgrade}-${desc}`}
+                      direction="row"
+                      spacing={1.5}
+                      sx={{
+                        alignItems: "center",
+                        p: 1.25,
+                        border: "1px solid rgba(192, 198, 220, 0.1)",
+                        borderRadius: 2,
+                        backgroundColor: "rgba(255, 255, 255, 0.018)",
+                      }}
+                    >
+                      {upgradeImages[upgrade] && (
+                        <img
+                          src={upgradeImages[upgrade]}
+                          alt={`Upgrade +${upgrade}`}
+                          style={{ display: "block", width: 36, height: 36, objectFit: "contain", flexShrink: 0 }}
+                        />
+                      )}
+                      <Typography>{desc}</Typography>
+                    </Stack>
+                  ))}
+              </Stack>
+            ) : (
+              <Typography color="text.secondary"><b>None</b> (progress is fairly linear through upgrades).</Typography>
+            )}
+          </Box>
+        }
         <Typography variant="h6">
-          Should you {actionLabel}?
+          {costume?.free ? `More info` : `Should you ${actionLabel}?`}
         </Typography>
         <Stack direction="column" spacing={1} sx={{ alignItems: "center" }}>
           <Typography>
             <b>Click the rating icons for the modes above to see more details about this costume's performance for that mode.</b>
           </Typography>
-          <Typography>
-            Also check out: <a href="https://zormolo.github.io/BD2-Banner-Recommendation/">BD2 Banner Recommendations</a> by Zormolo & Botan
-          </Typography>
+          {!costume?.free &&
+            <Typography>
+              Also check out: <a href="https://zormolo.github.io/BD2-Banner-Recommendation/">BD2 Banner Recommendations</a> by Zormolo & Botan
+            </Typography>
+          }
           <Typography>
             See <a href={wikiLink}>{costume.name} {costume.charName}</a> in the Miraheze Wiki for more information about this costume
           </Typography>
         </Stack>
       </DialogContent>
       <DialogActions>
-        <Button onClick={onClose}>Close</Button>
+        <Button onClick={handleClose}>Close</Button>
       </DialogActions>
       <Dialog
         open={Boolean(selectedRating)}
@@ -212,6 +269,69 @@ export const CostumeDetailsDialog = ({ costume, onClose, actionLabel = "pull" })
         </DialogContent>
         <DialogActions>
           <Button onClick={() => setSelectedRating(null)}>Close</Button>
+        </DialogActions>
+      </Dialog>
+      <Dialog
+        open={availabilityOpen}
+        onClose={() => setAvailabilityOpen(false)}
+        maxWidth="sm"
+        fullWidth
+        aria-labelledby="availability-history-title"
+      >
+        <DialogTitle id="availability-history-title">Availability history</DialogTitle>
+        <DialogContent>
+          {availabilityHistory.length ? (
+            <Stack spacing={1.25}>
+              {availabilityHistory.map((entry, index) => {
+                const type = availabilityTypes[entry.type] ?? {
+                  label: entry.type,
+                  icon: imgCustom,
+                  color: "#ffffff",
+                }
+
+                return (
+                  <Stack
+                    key={`${entry.type}-${entry.startDate ?? "no-date"}-${entry.endDate ?? "no-date"}-${index}`}
+                    direction="row"
+                    spacing={1.5}
+                    sx={{
+                      alignItems: "flex-start",
+                      p: 1.5,
+                      border: `1px solid ${type.color}38`,
+                      borderLeft: `3px solid ${type.color}`,
+                      borderRadius: 2,
+                      backgroundColor: "rgba(255, 255, 255, 0.018)",
+                    }}
+                  >
+                    <Box
+                      component="img"
+                      src={type.icon}
+                      alt=""
+                      sx={{ width: 34, height: 34, flexShrink: 0, objectFit: "contain" }}
+                    />
+                    <Box sx={{ minWidth: 0 }}>
+                      <Typography sx={{ color: type.color, fontWeight: 750 }}>
+                        {type.label}
+                      </Typography>
+                      <Typography variant="body2" color="text.secondary">
+                        {formatHistoryDate(entry.startDate)} {!entry.startDate && !entry.endDate ? "" : `— ${formatHistoryDate(entry.endDate)}`}
+                      </Typography>
+                      {entry.description && (
+                        <Typography variant="body2" sx={{ mt: 0.5 }}>
+                          {entry.description}
+                        </Typography>
+                      )}
+                    </Box>
+                  </Stack>
+                )
+              })}
+            </Stack>
+          ) : (
+            <Typography color="text.secondary">Hasn't yet been available.</Typography>
+          )}
+        </DialogContent>
+        <DialogActions>
+          <Button onClick={() => setAvailabilityOpen(false)}>Close</Button>
         </DialogActions>
       </Dialog>
     </Dialog>

@@ -1,0 +1,5700 @@
+[
+  {
+    "costumeId": 101,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2023-09-13",
+    "endDate": "2023-09-25"
+  },
+  {
+    "costumeId": 101,
+    "type": "custom",
+    "description": "1 copy obtained for free after starting the Knight of Blood pack.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 101,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-05-08",
+    "endDate": "2025-06-05"
+  },
+  {
+    "costumeId": 101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-09-13",
+    "endDate": "2023-09-25"
+  },
+  {
+    "costumeId": 102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-08-06",
+    "endDate": "2026-08-13"
+  },
+  {
+    "costumeId": 102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-04-10",
+    "endDate": "2025-04-24"
+  },
+  {
+    "costumeId": 102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-08-13",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-09-13",
+    "endDate": "2023-09-25"
+  },
+  {
+    "costumeId": 103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-12-20",
+    "endDate": "2024-01-03"
+  },
+  {
+    "costumeId": 103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-07-04",
+    "endDate": "2024-07-18"
+  },
+  {
+    "costumeId": 103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-01-16",
+    "endDate": "2025-01-31"
+  },
+  {
+    "costumeId": 103,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-09-25",
+    "endDate": "2023-10-11"
+  },
+  {
+    "costumeId": 103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-03",
+    "endDate": "2024-01-17"
+  },
+  {
+    "costumeId": 103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-06-20",
+    "endDate": "2024-07-04"
+  },
+  {
+    "costumeId": 103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-07-18",
+    "endDate": "2024-08-01"
+  },
+  {
+    "costumeId": 103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-31",
+    "endDate": "2025-02-13"
+  },
+  {
+    "costumeId": 104,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2025-12-23"
+  },
+  {
+    "costumeId": 104,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-02-28",
+    "endDate": "2024-03-27"
+  },
+  {
+    "costumeId": 104,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-30",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 105,
+    "type": "custom",
+    "description": "3 copies obtained for free after completing the Fury Angel pack on all difficulties (1 for each difficulty).",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 105,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-09-12",
+    "endDate": "2024-10-02"
+  },
+  {
+    "costumeId": 105,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-17",
+    "endDate": "2025-07-31"
+  },
+  {
+    "costumeId": 106,
+    "type": "custom",
+    "description": "1 copy obtained for free from a log-in event after the release of the Summer Knight pack.",
+    "startDate": "2023-08-02",
+    "endDate": "2023-09-06"
+  },
+  {
+    "costumeId": 106,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-16",
+    "endDate": "2023-08-30"
+  },
+  {
+    "costumeId": 201,
+    "type": "custom",
+    "description": "1 copy obtained for free from a quest during the Knight of Blood pack.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-09-25",
+    "endDate": "2023-10-11"
+  },
+  {
+    "costumeId": 202,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2023-10-11",
+    "endDate": "2023-10-25"
+  },
+  {
+    "costumeId": 202,
+    "type": "custom",
+    "description": "1 copy obtained for free from a quest during the Knight of Blood pack.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 202,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-17",
+    "endDate": "2024-01-31"
+  },
+  {
+    "costumeId": 203,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-02-07",
+    "endDate": "2024-02-21"
+  },
+  {
+    "costumeId": 203,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-03-20",
+    "endDate": "2025-04-03"
+  },
+  {
+    "costumeId": 203,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2023-10-11",
+    "endDate": "2023-11-08"
+  },
+  {
+    "costumeId": 203,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-06-20",
+    "endDate": "2024-07-18"
+  },
+  {
+    "costumeId": 203,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-02-28",
+    "endDate": "2024-03-13"
+  },
+  {
+    "costumeId": 203,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-04-10",
+    "endDate": "2025-04-24"
+  },
+  {
+    "costumeId": 204,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-06-22",
+    "endDate": "2023-07-05"
+  },
+  {
+    "costumeId": 204,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-07-05",
+    "endDate": "2023-07-19"
+  },
+  {
+    "costumeId": 204,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-04-24",
+    "endDate": "2024-05-08"
+  },
+  {
+    "costumeId": 206,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-08-02",
+    "endDate": "2023-08-23"
+  },
+  {
+    "costumeId": 206,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-07-04",
+    "endDate": "2024-07-18"
+  },
+  {
+    "costumeId": 206,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-06-19",
+    "endDate": "2025-07-17"
+  },
+  {
+    "costumeId": 206,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 206,
+    "type": "custom",
+    "description": "1 copy obtained for free after completing the Summer Knight pack.",
+    "startDate": "2023-08-02",
+    "endDate": null
+  },
+  {
+    "costumeId": 206,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-30",
+    "endDate": "2023-09-13"
+  },
+  {
+    "costumeId": 296,
+    "type": "custom",
+    "description": "Available to purchase from a Lucky Draw for a limited time.",
+    "startDate": "2025-06-18",
+    "endDate": "2025-07-16"
+  },
+  {
+    "costumeId": 301,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-05-29",
+    "endDate": "2024-06-12"
+  },
+  {
+    "costumeId": 301,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-05-15",
+    "endDate": "2025-05-29"
+  },
+  {
+    "costumeId": 301,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-01-31",
+    "endDate": "2024-02-14"
+  },
+  {
+    "costumeId": 301,
+    "type": "custom",
+    "description": "1 copy obtained for free from a quest during the Lapis Witch pack.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 301,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-03-27",
+    "endDate": "2024-04-10"
+  },
+  {
+    "costumeId": 301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-06-20",
+    "endDate": "2024-07-04"
+  },
+  {
+    "costumeId": 301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-31",
+    "endDate": "2025-02-13"
+  },
+  {
+    "costumeId": 301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-06-05",
+    "endDate": "2025-06-19"
+  },
+  {
+    "costumeId": 303,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-04-03",
+    "endDate": "2024-04-17"
+  },
+  {
+    "costumeId": 303,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2023-12-06",
+    "endDate": "2024-01-03"
+  },
+  {
+    "costumeId": 303,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-08-14",
+    "endDate": "2024-09-12"
+  },
+  {
+    "costumeId": 303,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-04-24",
+    "endDate": "2024-05-08"
+  },
+  {
+    "costumeId": 303,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-06-19",
+    "endDate": "2025-07-03"
+  },
+  {
+    "costumeId": 303,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-05-21",
+    "endDate": "2026-06-04"
+  },
+  {
+    "costumeId": 304,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-06-22",
+    "endDate": "2023-07-05"
+  },
+  {
+    "costumeId": 304,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-04-17",
+    "endDate": "2025-05-01"
+  },
+  {
+    "costumeId": 304,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 304,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-07-05",
+    "endDate": "2023-07-19"
+  },
+  {
+    "costumeId": 304,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-11-22",
+    "endDate": "2023-12-06"
+  },
+  {
+    "costumeId": 304,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-05-22",
+    "endDate": "2024-06-05"
+  },
+  {
+    "costumeId": 304,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-05-08",
+    "endDate": "2025-05-22"
+  },
+  {
+    "costumeId": 306,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-08-09",
+    "endDate": "2023-08-30"
+  },
+  {
+    "costumeId": 306,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-06-20",
+    "endDate": "2024-07-04"
+  },
+  {
+    "costumeId": 306,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-08-14",
+    "endDate": "2025-09-11"
+  },
+  {
+    "costumeId": 306,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 306,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-30",
+    "endDate": "2023-09-13"
+  },
+  {
+    "costumeId": 396,
+    "type": "custom",
+    "description": "Available to purchase from a Lucky Draw for a limited time.",
+    "startDate": "2026-06-04",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 401,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2023-11-08",
+    "endDate": "2023-11-22"
+  },
+  {
+    "costumeId": 401,
+    "type": "custom",
+    "description": "1 copy obtained for free from a quest during the Mist Man pack.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 401,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-10-23",
+    "endDate": "2025-11-20"
+  },
+  {
+    "costumeId": 401,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-05-07",
+    "endDate": "2026-06-04"
+  },
+  {
+    "costumeId": 401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-10-25",
+    "endDate": "2023-11-08"
+  },
+  {
+    "costumeId": 402,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2023-11-08",
+    "endDate": "2023-12-06"
+  },
+  {
+    "costumeId": 402,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-01-17",
+    "endDate": "2024-02-14"
+  },
+  {
+    "costumeId": 402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-02",
+    "endDate": "2023-08-16"
+  },
+  {
+    "costumeId": 402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-02-13",
+    "endDate": "2025-02-27"
+  },
+  {
+    "costumeId": 403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-12-30",
+    "endDate": "2026-01-08"
+  },
+  {
+    "costumeId": 403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-10-11",
+    "endDate": "2023-10-25"
+  },
+  {
+    "costumeId": 403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-04-10",
+    "endDate": "2024-04-24"
+  },
+  {
+    "costumeId": 403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-06-05",
+    "endDate": "2025-06-19"
+  },
+  {
+    "costumeId": 403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-01-29"
+  },
+  {
+    "costumeId": 406,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-09",
+    "endDate": "2026-07-16"
+  },
+  {
+    "costumeId": 406,
+    "type": "custom",
+    "description": "1 copy obtained for free for a limited time after completing the Summer Knight pack.",
+    "startDate": "2023-08-02",
+    "endDate": "2023-09-06"
+  },
+  {
+    "costumeId": 406,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-16",
+    "endDate": "2023-08-30"
+  },
+  {
+    "costumeId": 406,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-16",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 501,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-08-01",
+    "endDate": "2024-08-14"
+  },
+  {
+    "costumeId": 501,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-05-07",
+    "endDate": "2026-05-21"
+  },
+  {
+    "costumeId": 501,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2023-12-20",
+    "endDate": "2024-01-17"
+  },
+  {
+    "costumeId": 501,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-07-19",
+    "endDate": "2023-08-02"
+  },
+  {
+    "costumeId": 501,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-14",
+    "endDate": "2024-08-29"
+  },
+  {
+    "costumeId": 502,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-09-25",
+    "endDate": "2023-10-11"
+  },
+  {
+    "costumeId": 502,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-04-24",
+    "endDate": "2024-05-08"
+  },
+  {
+    "costumeId": 502,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-04-10",
+    "endDate": "2025-05-08"
+  },
+  {
+    "costumeId": 502,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-10-31",
+    "endDate": "2024-12-05"
+  },
+  {
+    "costumeId": 502,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-10-11",
+    "endDate": "2023-10-25"
+  },
+  {
+    "costumeId": 502,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-05-08",
+    "endDate": "2024-05-22"
+  },
+  {
+    "costumeId": 502,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-30",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 504,
+    "type": "custom",
+    "description": "1 copy obtained for free from the Guide Pass (Step 4).",
+    "startDate": "2025-06-18",
+    "endDate": null
+  },
+  {
+    "costumeId": 504,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-01-31",
+    "endDate": "2024-02-28"
+  },
+  {
+    "costumeId": 504,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-07-31",
+    "endDate": "2025-08-28"
+  },
+  {
+    "costumeId": 504,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 504,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-02-27",
+    "endDate": "2025-03-13"
+  },
+  {
+    "costumeId": 506,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free after finishing the Half Anniversary event.",
+    "startDate": "2023-12-19",
+    "endDate": "2024-01-17"
+  },
+  {
+    "costumeId": 506,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free after finishing the reintroduced Half Anniversary event.",
+    "startDate": "2025-06-18",
+    "endDate": null
+  },
+  {
+    "costumeId": 601,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-01-22"
+  },
+  {
+    "costumeId": 601,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-11-21",
+    "endDate": "2024-12-05"
+  },
+  {
+    "costumeId": 601,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-11-08",
+    "endDate": "2023-11-22"
+  },
+  {
+    "costumeId": 601,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-04-10",
+    "endDate": "2024-04-24"
+  },
+  {
+    "costumeId": 601,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-01-29",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 604,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-11-15",
+    "endDate": "2023-11-29"
+  },
+  {
+    "costumeId": 604,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-09-25",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 604,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-12-06",
+    "endDate": "2023-12-20"
+  },
+  {
+    "costumeId": 701,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-01-10",
+    "endDate": "2024-01-24"
+  },
+  {
+    "costumeId": 701,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-10-31",
+    "endDate": "2024-11-14"
+  },
+  {
+    "costumeId": 701,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-08-01",
+    "endDate": "2024-08-29"
+  },
+  {
+    "costumeId": 701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-07-19",
+    "endDate": "2023-08-02"
+  },
+  {
+    "costumeId": 701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-31",
+    "endDate": "2024-02-14"
+  },
+  {
+    "costumeId": 701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-02"
+  },
+  {
+    "costumeId": 701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-03",
+    "endDate": "2025-07-17"
+  },
+  {
+    "costumeId": 706,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-12-20",
+    "endDate": "2024-01-03"
+  },
+  {
+    "costumeId": 706,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 706,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-12-04",
+    "endDate": "2025-12-30"
+  },
+  {
+    "costumeId": 706,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-10"
+  },
+  {
+    "costumeId": 707,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-09-05",
+    "endDate": "2024-09-26"
+  },
+  {
+    "costumeId": 707,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-07-10",
+    "endDate": "2025-07-24"
+  },
+  {
+    "costumeId": 707,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-02",
+    "endDate": "2024-10-17"
+  },
+  {
+    "costumeId": 707,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-31",
+    "endDate": "2025-08-14"
+  },
+  {
+    "costumeId": 707,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-01-29",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 707,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-06-18"
+  },
+  {
+    "costumeId": 708,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free after finishing the 2nd Anniversary event.",
+    "startDate": "2025-06-18",
+    "endDate": null
+  },
+  {
+    "costumeId": 801,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-04-24",
+    "endDate": "2025-05-08"
+  },
+  {
+    "costumeId": 801,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-02-28",
+    "endDate": "2024-03-13"
+  },
+  {
+    "costumeId": 801,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-22"
+  },
+  {
+    "costumeId": 801,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2023-08-30",
+    "endDate": "2023-09-25"
+  },
+  {
+    "costumeId": 801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-06-05",
+    "endDate": "2024-06-20"
+  },
+  {
+    "costumeId": 801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-05-08",
+    "endDate": "2025-05-22"
+  },
+  {
+    "costumeId": 801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-04-23",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 804,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-09-06",
+    "endDate": "2023-09-20"
+  },
+  {
+    "costumeId": 804,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-09-19",
+    "endDate": "2024-10-02"
+  },
+  {
+    "costumeId": 804,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 804,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-09-25",
+    "endDate": "2023-10-11"
+  },
+  {
+    "costumeId": 804,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-02-14",
+    "endDate": "2024-02-28"
+  },
+  {
+    "costumeId": 804,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-02",
+    "endDate": "2024-10-17"
+  },
+  {
+    "costumeId": 806,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-02-21",
+    "endDate": "2024-03-06"
+  },
+  {
+    "costumeId": 806,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-09-04",
+    "endDate": "2025-09-18"
+  },
+  {
+    "costumeId": 806,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-03-13",
+    "endDate": "2024-03-27"
+  },
+  {
+    "costumeId": 806,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-29",
+    "endDate": "2024-09-12"
+  },
+  {
+    "costumeId": 806,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-03-13",
+    "endDate": "2025-03-27"
+  },
+  {
+    "costumeId": 806,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-09-25",
+    "endDate": "2025-10-10"
+  },
+  {
+    "costumeId": 807,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-08-28",
+    "endDate": "2025-09-11"
+  },
+  {
+    "costumeId": 807,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-04-30",
+    "endDate": "2026-05-14"
+  },
+  {
+    "costumeId": 807,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-03-12",
+    "endDate": "2026-04-09"
+  },
+  {
+    "costumeId": 807,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-09-11",
+    "endDate": "2025-09-25"
+  },
+  {
+    "costumeId": 807,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-05-21",
+    "endDate": "2026-06-04"
+  },
+  {
+    "costumeId": 1001,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2023-08-16",
+    "endDate": "2023-08-30"
+  },
+  {
+    "costumeId": 1001,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-03"
+  },
+  {
+    "costumeId": 1001,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-06-05",
+    "endDate": "2025-07-03"
+  },
+  {
+    "costumeId": 1001,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-03-13",
+    "endDate": "2024-04-10"
+  },
+  {
+    "costumeId": 1001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-16",
+    "endDate": "2023-08-30"
+  },
+  {
+    "costumeId": 1001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-11-22",
+    "endDate": "2023-12-06"
+  },
+  {
+    "costumeId": 1001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-14",
+    "endDate": "2024-08-29"
+  },
+  {
+    "costumeId": 1001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-13"
+  },
+  {
+    "costumeId": 1002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-11-22",
+    "endDate": "2023-12-06"
+  },
+  {
+    "costumeId": 1002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-09-12",
+    "endDate": "2024-09-19"
+  },
+  {
+    "costumeId": 1002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 1002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-12-06",
+    "endDate": "2023-12-20"
+  },
+  {
+    "costumeId": 1002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-05-22",
+    "endDate": "2024-06-05"
+  },
+  {
+    "costumeId": 1002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-31",
+    "endDate": "2025-02-13"
+  },
+  {
+    "costumeId": 1002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-08-14",
+    "endDate": "2025-08-28"
+  },
+  {
+    "costumeId": 1002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-03-26",
+    "endDate": "2026-04-09"
+  },
+  {
+    "costumeId": 1002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-08-27",
+    "endDate": "2026-09-10"
+  },
+  {
+    "costumeId": 1004,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-08-23",
+    "endDate": "2023-09-06"
+  },
+  {
+    "costumeId": 1004,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-04-10",
+    "endDate": "2025-04-24"
+  },
+  {
+    "costumeId": 1004,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-09-13",
+    "endDate": "2023-09-25"
+  },
+  {
+    "costumeId": 1004,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-12-06",
+    "endDate": "2023-12-20"
+  },
+  {
+    "costumeId": 1004,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-17",
+    "endDate": "2024-10-31"
+  },
+  {
+    "costumeId": 1004,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-04-24",
+    "endDate": "2025-05-08"
+  },
+  {
+    "costumeId": 1004,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-05-21",
+    "endDate": "2026-06-04"
+  },
+  {
+    "costumeId": 1006,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-08-14",
+    "endDate": "2025-08-28"
+  },
+  {
+    "costumeId": 1006,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-04-02",
+    "endDate": "2026-04-16"
+  },
+  {
+    "costumeId": 1006,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-03-12",
+    "endDate": "2026-04-09"
+  },
+  {
+    "costumeId": 1006,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-08-28",
+    "endDate": "2025-09-11"
+  },
+  {
+    "costumeId": 1006,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-04-23",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 1092,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 1101,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-04-10",
+    "endDate": "2024-04-24"
+  },
+  {
+    "costumeId": 1101,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-06"
+  },
+  {
+    "costumeId": 1101,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-03-27",
+    "endDate": "2024-04-10"
+  },
+  {
+    "costumeId": 1101,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-06-05",
+    "endDate": "2025-07-03"
+  },
+  {
+    "costumeId": 1101,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 1101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-02",
+    "endDate": "2023-08-16"
+  },
+  {
+    "costumeId": 1101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-04-24",
+    "endDate": "2024-05-08"
+  },
+  {
+    "costumeId": 1101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-04-23",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 1106,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-03-13",
+    "endDate": "2024-03-27"
+  },
+  {
+    "costumeId": 1106,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-02-06",
+    "endDate": "2025-02-20"
+  },
+  {
+    "costumeId": 1106,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 1106,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-02-12",
+    "endDate": "2026-03-12"
+  },
+  {
+    "costumeId": 1106,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-03-27",
+    "endDate": "2024-04-10"
+  },
+  {
+    "costumeId": 1106,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-06-05",
+    "endDate": "2024-06-20"
+  },
+  {
+    "costumeId": 1106,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-17",
+    "endDate": "2024-10-31"
+  },
+  {
+    "costumeId": 1106,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-02-27",
+    "endDate": "2025-03-13"
+  },
+  {
+    "costumeId": 1106,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-09-25",
+    "endDate": "2025-10-10"
+  },
+  {
+    "costumeId": 1106,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-16",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 1106,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-10-08",
+    "endDate": "2026-10-22"
+  },
+  {
+    "costumeId": 1107,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-08-14",
+    "endDate": "2024-09-05"
+  },
+  {
+    "costumeId": 1107,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-06-19",
+    "endDate": "2025-07-17"
+  },
+  {
+    "costumeId": 1107,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-08-14",
+    "endDate": "2025-09-11"
+  },
+  {
+    "costumeId": 1107,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 1197,
+    "type": "custom",
+    "description": "Available to purchase from a Lucky Draw for a limited time.",
+    "startDate": "2025-08-13",
+    "endDate": "2025-09-11"
+  },
+  {
+    "costumeId": 1201,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-03-06",
+    "endDate": "2024-03-20"
+  },
+  {
+    "costumeId": 1201,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-05-22",
+    "endDate": "2024-06-05"
+  },
+  {
+    "costumeId": 1201,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2023-09-13",
+    "endDate": "2023-10-11"
+  },
+  {
+    "costumeId": 1201,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-06-05",
+    "endDate": "2024-07-04"
+  },
+  {
+    "costumeId": 1201,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-11-20",
+    "endDate": "2025-12-16"
+  },
+  {
+    "costumeId": 1201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-03-27",
+    "endDate": "2024-04-10"
+  },
+  {
+    "costumeId": 1201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-03-13",
+    "endDate": "2025-03-27"
+  },
+  {
+    "costumeId": 1201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-11-05",
+    "endDate": "2026-11-19"
+  },
+  {
+    "costumeId": 1206,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-09-13",
+    "endDate": "2023-09-25"
+  },
+  {
+    "costumeId": 1206,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-07-18",
+    "endDate": "2024-08-14"
+  },
+  {
+    "costumeId": 1206,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-09-25",
+    "endDate": "2023-10-11"
+  },
+  {
+    "costumeId": 1206,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-02-28",
+    "endDate": "2024-03-13"
+  },
+  {
+    "costumeId": 1206,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-17",
+    "endDate": "2025-07-31"
+  },
+  {
+    "costumeId": 1206,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-04",
+    "endDate": "2025-12-16"
+  },
+  {
+    "costumeId": 1207,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-02-14",
+    "endDate": "2024-02-28"
+  },
+  {
+    "costumeId": 1207,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-02-19",
+    "endDate": "2026-03-05"
+  },
+  {
+    "costumeId": 1207,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-11-05",
+    "endDate": "2026-12-03"
+  },
+  {
+    "costumeId": 1207,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-07-03",
+    "endDate": "2025-07-31"
+  },
+  {
+    "costumeId": 1207,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-02-28",
+    "endDate": "2024-03-13"
+  },
+  {
+    "costumeId": 1207,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-09-12",
+    "endDate": "2024-10-02"
+  },
+  {
+    "costumeId": 1207,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-03-12",
+    "endDate": "2026-03-26"
+  },
+  {
+    "costumeId": 1207,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 1297,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-11-05",
+    "endDate": "2026-12-03"
+  },
+  {
+    "costumeId": 2401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-10-25",
+    "endDate": "2023-11-08"
+  },
+  {
+    "costumeId": 2401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-02-07",
+    "endDate": "2024-02-21"
+  },
+  {
+    "costumeId": 2401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-06-20",
+    "endDate": "2024-07-04"
+  },
+  {
+    "costumeId": 2401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-02"
+  },
+  {
+    "costumeId": 2401,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-10-02",
+    "endDate": "2024-10-17"
+  },
+  {
+    "costumeId": 2401,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 2401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-11-08",
+    "endDate": "2023-11-22"
+  },
+  {
+    "costumeId": 2401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-02-28",
+    "endDate": "2024-03-13"
+  },
+  {
+    "costumeId": 2401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-07-04",
+    "endDate": "2024-07-18"
+  },
+  {
+    "costumeId": 2401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-02",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 2403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-02-12",
+    "endDate": "2026-02-26"
+  },
+  {
+    "costumeId": 2403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-02-26",
+    "endDate": "2026-03-12"
+  },
+  {
+    "costumeId": 2406,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-01-03",
+    "endDate": "2024-01-17"
+  },
+  {
+    "costumeId": 2406,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-12-12",
+    "endDate": "2024-12-26"
+  },
+  {
+    "costumeId": 2406,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-08-27",
+    "endDate": "2026-09-23"
+  },
+  {
+    "costumeId": 2406,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-07-31",
+    "endDate": "2025-08-28"
+  },
+  {
+    "costumeId": 2406,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-17",
+    "endDate": "2024-01-31"
+  },
+  {
+    "costumeId": 2406,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-06-20",
+    "endDate": "2024-07-04"
+  },
+  {
+    "costumeId": 2406,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-02",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 2406,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-11-20",
+    "endDate": "2025-12-04"
+  },
+  {
+    "costumeId": 3201,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-05-08",
+    "endDate": "2024-05-22"
+  },
+  {
+    "costumeId": 3201,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-03"
+  },
+  {
+    "costumeId": 3201,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-06-05",
+    "endDate": "2025-06-19"
+  },
+  {
+    "costumeId": 3201,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 3201,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-09-12",
+    "endDate": "2024-10-17"
+  },
+  {
+    "costumeId": 3201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-05-22",
+    "endDate": "2024-06-05"
+  },
+  {
+    "costumeId": 3201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-02",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 3201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-04",
+    "endDate": "2025-12-16"
+  },
+  {
+    "costumeId": 3201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 3202,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-07-18",
+    "endDate": "2024-08-01"
+  },
+  {
+    "costumeId": 3202,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 3202,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-01",
+    "endDate": "2024-08-14"
+  },
+  {
+    "costumeId": 3202,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-02"
+  },
+  {
+    "costumeId": 3202,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-08-28",
+    "endDate": "2025-09-11"
+  },
+  {
+    "costumeId": 3202,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-03"
+  },
+  {
+    "costumeId": 3203,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 3203,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-12-11",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 3301,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-09-26",
+    "endDate": "2024-10-10"
+  },
+  {
+    "costumeId": 3301,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-05-08",
+    "endDate": "2025-05-22"
+  },
+  {
+    "costumeId": 3301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-17",
+    "endDate": "2024-10-31"
+  },
+  {
+    "costumeId": 3301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-05-07",
+    "endDate": "2026-05-21"
+  },
+  {
+    "costumeId": 3302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-06-27",
+    "endDate": "2024-07-11"
+  },
+  {
+    "costumeId": 3302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-06-12",
+    "endDate": "2025-06-26"
+  },
+  {
+    "costumeId": 3302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 3302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-07-18",
+    "endDate": "2024-08-01"
+  },
+  {
+    "costumeId": 3302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-03",
+    "endDate": "2025-07-17"
+  },
+  {
+    "costumeId": 3302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-02-26",
+    "endDate": "2026-03-12"
+  },
+  {
+    "costumeId": 3302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-13"
+  },
+  {
+    "costumeId": 3303,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-12-05",
+    "endDate": "2024-12-26"
+  },
+  {
+    "costumeId": 3303,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-11-27",
+    "endDate": "2025-12-11"
+  },
+  {
+    "costumeId": 3303,
+    "type": "custom",
+    "description": "1 copy obtained for free from the Guide Pass (Step 1).",
+    "startDate": "2025-06-18",
+    "endDate": null
+  },
+  {
+    "costumeId": 3303,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-02",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 3303,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2025-12-30"
+  },
+  {
+    "costumeId": 3303,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-10-08",
+    "endDate": "2026-10-22"
+  },
+  {
+    "costumeId": 3392,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 3401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-08-22",
+    "endDate": "2024-09-12"
+  },
+  {
+    "costumeId": 3401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-08-21",
+    "endDate": "2025-09-04"
+  },
+  {
+    "costumeId": 3401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-05-28",
+    "endDate": "2026-06-11"
+  },
+  {
+    "costumeId": 3401,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-01-16",
+    "endDate": "2025-02-13"
+  },
+  {
+    "costumeId": 3401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-09-12",
+    "endDate": "2024-10-02"
+  },
+  {
+    "costumeId": 3401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-09-11",
+    "endDate": "2025-09-25"
+  },
+  {
+    "costumeId": 3401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-06-18",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 3401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-10-22",
+    "endDate": "2026-11-05"
+  },
+  {
+    "costumeId": 3402,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free after finishing the 1.5th Anniversary event.",
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 3402,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free after finishing the reintroduced 1.5th Anniversary event.",
+    "startDate": "2025-06-18",
+    "endDate": null
+  },
+  {
+    "costumeId": 3403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-04-24",
+    "endDate": "2025-05-08"
+  },
+  {
+    "costumeId": 3403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-10-22",
+    "endDate": "2026-11-05"
+  },
+  {
+    "costumeId": 3403,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-02-12",
+    "endDate": "2026-02-26"
+  },
+  {
+    "costumeId": 3403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-05-08",
+    "endDate": "2025-05-22"
+  },
+  {
+    "costumeId": 3403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-11-05",
+    "endDate": "2026-11-19"
+  },
+  {
+    "costumeId": 3501,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-07-04",
+    "endDate": "2024-07-18"
+  },
+  {
+    "costumeId": 3501,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-07-24",
+    "endDate": "2025-08-07"
+  },
+  {
+    "costumeId": 3501,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-03-19",
+    "endDate": "2026-04-02"
+  },
+  {
+    "costumeId": 3501,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 3501,
+    "type": "custom",
+    "description": "1 copy obtained for free from a quest during the Edge of Dimensions pack.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 3501,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-01-02",
+    "endDate": "2025-02-13"
+  },
+  {
+    "costumeId": 3501,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-22"
+  },
+  {
+    "costumeId": 3501,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-07-18",
+    "endDate": "2024-08-01"
+  },
+  {
+    "costumeId": 3501,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-08-14",
+    "endDate": "2025-08-28"
+  },
+  {
+    "costumeId": 3501,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-04-23"
+  },
+  {
+    "costumeId": 3502,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-31"
+  },
+  {
+    "costumeId": 3601,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-11-20",
+    "endDate": "2025-12-04"
+  },
+  {
+    "costumeId": 3601,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 3601,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-06-18"
+  },
+  {
+    "costumeId": 3601,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-04",
+    "endDate": "2025-12-16"
+  },
+  {
+    "costumeId": 3601,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-03-12",
+    "endDate": "2026-03-26"
+  },
+  {
+    "costumeId": 3601,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-10-08",
+    "endDate": "2026-10-22"
+  },
+  {
+    "costumeId": 3602,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-07-31",
+    "endDate": "2025-08-14"
+  },
+  {
+    "costumeId": 3602,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-08-14",
+    "endDate": "2025-08-28"
+  },
+  {
+    "costumeId": 3602,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-06-18",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 3603,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-07-17",
+    "endDate": "2025-07-31"
+  },
+  {
+    "costumeId": 3603,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-31",
+    "endDate": "2025-08-14"
+  },
+  {
+    "costumeId": 3603,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-08-13",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 3604,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-02-26",
+    "endDate": "2026-03-19"
+  },
+  {
+    "costumeId": 3604,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-31"
+  },
+  {
+    "costumeId": 3604,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-03-26",
+    "endDate": "2026-04-09"
+  },
+  {
+    "costumeId": 3604,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 3694,
+    "type": "custom",
+    "description": "Available to claim for free for all players.",
+    "startDate": "2026-12-03",
+    "endDate": null
+  },
+  {
+    "costumeId": 3701,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-02-13",
+    "endDate": "2025-02-27"
+  },
+  {
+    "costumeId": 3701,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-02-05",
+    "endDate": "2026-02-19"
+  },
+  {
+    "costumeId": 3701,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-10-23",
+    "endDate": "2025-11-06"
+  },
+  {
+    "costumeId": 3701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-02-27",
+    "endDate": "2025-03-13"
+  },
+  {
+    "costumeId": 3701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-02-26",
+    "endDate": "2026-03-12"
+  },
+  {
+    "costumeId": 3701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-09-10",
+    "endDate": "2026-09-23"
+  },
+  {
+    "costumeId": 3702,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-01-29",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 3702,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-08-27",
+    "endDate": "2026-09-23"
+  },
+  {
+    "costumeId": 3702,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-02-12",
+    "endDate": "2026-02-26"
+  },
+  {
+    "costumeId": 3703,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-02-27",
+    "endDate": "2025-03-13"
+  },
+  {
+    "costumeId": 3703,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-11-06",
+    "endDate": "2025-11-20"
+  },
+  {
+    "costumeId": 3703,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-08-27",
+    "endDate": "2026-09-23"
+  },
+  {
+    "costumeId": 3703,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-03-13",
+    "endDate": "2025-03-27"
+  },
+  {
+    "costumeId": 3703,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-09-11",
+    "endDate": "2025-09-25"
+  },
+  {
+    "costumeId": 3703,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-11-20",
+    "endDate": "2025-12-04"
+  },
+  {
+    "costumeId": 3703,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 3793,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-08-27",
+    "endDate": "2026-09-23"
+  },
+  {
+    "costumeId": 3801,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-03-13",
+    "endDate": "2025-03-27"
+  },
+  {
+    "costumeId": 3801,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-11-20",
+    "endDate": "2025-12-04"
+  },
+  {
+    "costumeId": 3801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-03-27",
+    "endDate": "2025-04-10"
+  },
+  {
+    "costumeId": 3801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-04-23",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 3802,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-01-31",
+    "endDate": "2025-02-13"
+  },
+  {
+    "costumeId": 3802,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 3802,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-09-25",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 3802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-02-13",
+    "endDate": "2025-02-27"
+  },
+  {
+    "costumeId": 3802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-02-12",
+    "endDate": "2026-02-26"
+  },
+  {
+    "costumeId": 3802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-09-10",
+    "endDate": "2026-09-23"
+  },
+  {
+    "costumeId": 3803,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-04-23",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 3803,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-05-07",
+    "endDate": "2026-05-21"
+  },
+  {
+    "costumeId": 3892,
+    "type": "custom",
+    "description": "Granted to all players for free from a season pass for a limited time.",
+    "startDate": "2026-01-15",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 3901,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-09-11",
+    "endDate": "2025-09-25"
+  },
+  {
+    "costumeId": 3901,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-04-16",
+    "endDate": "2026-04-30"
+  },
+  {
+    "costumeId": 3901,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-16"
+  },
+  {
+    "costumeId": 3901,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-09-25",
+    "endDate": "2025-10-10"
+  },
+  {
+    "costumeId": 3901,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-05-07",
+    "endDate": "2026-05-21"
+  },
+  {
+    "costumeId": 3902,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-10-30",
+    "endDate": "2025-11-20"
+  },
+  {
+    "costumeId": 3902,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-11-20",
+    "endDate": "2025-12-04"
+  },
+  {
+    "costumeId": 4001,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-10-02",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 4001,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 4001,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-03-12",
+    "endDate": "2026-03-26"
+  },
+  {
+    "costumeId": 4001,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-08-27",
+    "endDate": "2026-09-10"
+  },
+  {
+    "costumeId": 4001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-10-23",
+    "endDate": "2025-11-06"
+  },
+  {
+    "costumeId": 4001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-16"
+  },
+  {
+    "costumeId": 4002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 4002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 4091,
+    "type": "custom",
+    "description": "Available to claim for free for all players.",
+    "startDate": "2026-06-04",
+    "endDate": null
+  },
+  {
+    "costumeId": 4101,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-09-25",
+    "endDate": "2025-10-10"
+  },
+  {
+    "costumeId": 4101,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-13"
+  },
+  {
+    "costumeId": 4101,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-10-22",
+    "endDate": "2026-11-19"
+  },
+  {
+    "costumeId": 4101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 4101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-05-07",
+    "endDate": "2026-05-21"
+  },
+  {
+    "costumeId": 4102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-12-30",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 4102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-10-08",
+    "endDate": "2026-11-05"
+  },
+  {
+    "costumeId": 4102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-01-29"
+  },
+  {
+    "costumeId": 4102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-11-05",
+    "endDate": "2026-11-19"
+  },
+  {
+    "costumeId": 4192,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-10-08",
+    "endDate": "2026-11-05"
+  },
+  {
+    "costumeId": 4201,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-03-12",
+    "endDate": "2026-03-26"
+  },
+  {
+    "costumeId": 4201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-03-26",
+    "endDate": "2026-04-09"
+  },
+  {
+    "costumeId": 4202,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-05-07",
+    "endDate": "2026-05-21"
+  },
+  {
+    "costumeId": 4202,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-05-21",
+    "endDate": "2026-06-04"
+  },
+  {
+    "costumeId": 4292,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-14"
+  },
+  {
+    "costumeId": 4301,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-06-18"
+  },
+  {
+    "costumeId": 4301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-06-18",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 4302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-10-08",
+    "endDate": "2026-10-22"
+  },
+  {
+    "costumeId": 4302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-10-22",
+    "endDate": "2026-11-05"
+  },
+  {
+    "costumeId": 20001,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-06-05",
+    "endDate": "2024-06-19"
+  },
+  {
+    "costumeId": 20001,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 20001,
+    "type": "custom",
+    "description": "1 copy obtained for free from a dice game during the Mushoku Tensei collaboration event.",
+    "startDate": "2024-06-05",
+    "endDate": "2024-06-19"
+  },
+  {
+    "costumeId": 20001,
+    "type": "custom",
+    "description": "1 copy obtained for free from a dice game during the Mushoku Tensei collaboration event.",
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 20002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-06-05",
+    "endDate": "2024-06-19"
+  },
+  {
+    "costumeId": 20002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 20101,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-05-22",
+    "endDate": "2024-06-19"
+  },
+  {
+    "costumeId": 20101,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 20101,
+    "type": "custom",
+    "description": "1 copy obtained for free from a bingo game during the Mushoku Tensei collaboration event.",
+    "startDate": "2024-05-23",
+    "endDate": "2024-06-19"
+  },
+  {
+    "costumeId": 20101,
+    "type": "custom",
+    "description": "1 copy obtained for free from a bingo game during the Mushoku Tensei collaboration event.",
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 20102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-05-22",
+    "endDate": "2024-06-19"
+  },
+  {
+    "costumeId": 20102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 20201,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free from a special event during the Senran Kagura collaboration event.",
+    "startDate": "2024-10-02",
+    "endDate": "2024-10-31"
+  },
+  {
+    "costumeId": 20201,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free from a special event during the Senran Kagura collaboration event.",
+    "startDate": "2026-04-09",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 20301,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-10-02",
+    "endDate": "2024-10-31"
+  },
+  {
+    "costumeId": 20301,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 20401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-10-17",
+    "endDate": "2024-10-31"
+  },
+  {
+    "costumeId": 20401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-02-13",
+    "endDate": "2025-02-20"
+  },
+  {
+    "costumeId": 20401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 20501,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-10-02",
+    "endDate": "2024-10-31"
+  },
+  {
+    "costumeId": 20501,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 20601,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free from a special event during the Goblin Slayer collaboration event.",
+    "startDate": "2025-05-08",
+    "endDate": "2025-06-05"
+  },
+  {
+    "costumeId": 20701,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-05-08",
+    "endDate": "2025-06-05"
+  },
+  {
+    "costumeId": 20801,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-05-08",
+    "endDate": "2025-06-05"
+  },
+  {
+    "costumeId": 20901,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-05-22",
+    "endDate": "2025-06-05"
+  },
+  {
+    "costumeId": 21001,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 21101,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free from an event during the Chained Soldier 2 collaboration event.",
+    "startDate": "2026-09-10",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 21201,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-09-10",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 21291,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-09-10",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 21301,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 21391,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 60301,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-08-20",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 60301,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-10-22",
+    "endDate": "2026-11-05"
+  },
+  {
+    "costumeId": 60301,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-04-24",
+    "endDate": "2024-05-22"
+  },
+  {
+    "costumeId": 60301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-12-06",
+    "endDate": "2023-12-20"
+  },
+  {
+    "costumeId": 60301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-08-27",
+    "endDate": "2026-09-10"
+  },
+  {
+    "costumeId": 60302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-01-29",
+    "endDate": "2026-02-05"
+  },
+  {
+    "costumeId": 60302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-31",
+    "endDate": "2024-02-14"
+  },
+  {
+    "costumeId": 60302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-09-12",
+    "endDate": "2024-10-02"
+  },
+  {
+    "costumeId": 60302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-02-12",
+    "endDate": "2026-02-26"
+  },
+  {
+    "costumeId": 60401,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-01-03",
+    "endDate": "2024-01-17"
+  },
+  {
+    "costumeId": 60401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-10-25",
+    "endDate": "2023-11-08"
+  },
+  {
+    "costumeId": 60401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-01",
+    "endDate": "2024-08-14"
+  },
+  {
+    "costumeId": 60401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-04-24",
+    "endDate": "2025-05-08"
+  },
+  {
+    "costumeId": 60401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2025-12-30"
+  },
+  {
+    "costumeId": 60401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-10-08",
+    "endDate": "2026-10-22"
+  },
+  {
+    "costumeId": 60402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-03-06",
+    "endDate": "2025-03-20"
+  },
+  {
+    "costumeId": 60402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-10-08",
+    "endDate": "2026-10-22"
+  },
+  {
+    "costumeId": 60402,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2023-09-25",
+    "endDate": "2023-10-25"
+  },
+  {
+    "costumeId": 60402,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-05-08",
+    "endDate": "2024-06-05"
+  },
+  {
+    "costumeId": 60402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-12-20",
+    "endDate": "2024-01-03"
+  },
+  {
+    "costumeId": 60402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-31",
+    "endDate": "2024-11-21"
+  },
+  {
+    "costumeId": 60402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-03-27",
+    "endDate": "2025-04-10"
+  },
+  {
+    "costumeId": 60402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-09-25",
+    "endDate": "2025-10-10"
+  },
+  {
+    "costumeId": 60402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-10-22",
+    "endDate": "2026-11-05"
+  },
+  {
+    "costumeId": 60403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-12-27",
+    "endDate": "2024-01-10"
+  },
+  {
+    "costumeId": 60403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-12-26",
+    "endDate": "2025-01-23"
+  },
+  {
+    "costumeId": 60403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-12-11",
+    "endDate": "2026-01-08"
+  },
+  {
+    "costumeId": 60403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 60501,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-08-30",
+    "endDate": "2023-09-13"
+  },
+  {
+    "costumeId": 60501,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-07-18",
+    "endDate": "2024-08-01"
+  },
+  {
+    "costumeId": 60501,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-02-14",
+    "endDate": "2024-03-13"
+  },
+  {
+    "costumeId": 60501,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-12-05",
+    "endDate": "2025-01-02"
+  },
+  {
+    "costumeId": 60501,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-09-13",
+    "endDate": "2023-09-25"
+  },
+  {
+    "costumeId": 60502,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-08-30",
+    "endDate": "2023-09-13"
+  },
+  {
+    "costumeId": 60502,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-05-22",
+    "endDate": "2024-06-19"
+  },
+  {
+    "costumeId": 60502,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-11-20",
+    "endDate": "2025-12-16"
+  },
+  {
+    "costumeId": 60502,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-03-13",
+    "endDate": "2025-04-10"
+  },
+  {
+    "costumeId": 60502,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 60502,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-09-13",
+    "endDate": "2023-09-25"
+  },
+  {
+    "costumeId": 60502,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-02-14",
+    "endDate": "2024-02-28"
+  },
+  {
+    "costumeId": 60601,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-02-20",
+    "endDate": "2025-03-06"
+  },
+  {
+    "costumeId": 60601,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-08-13",
+    "endDate": "2026-08-20"
+  },
+  {
+    "costumeId": 60601,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 60601,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2023-10-25",
+    "endDate": "2023-11-22"
+  },
+  {
+    "costumeId": 60601,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-17",
+    "endDate": "2024-10-31"
+  },
+  {
+    "costumeId": 60601,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-03-13",
+    "endDate": "2025-03-27"
+  },
+  {
+    "costumeId": 60602,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-11-08",
+    "endDate": "2023-11-22"
+  },
+  {
+    "costumeId": 60602,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-02",
+    "endDate": "2023-08-16"
+  },
+  {
+    "costumeId": 60602,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-11-22",
+    "endDate": "2023-12-06"
+  },
+  {
+    "costumeId": 60602,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-03-27",
+    "endDate": "2024-04-10"
+  },
+  {
+    "costumeId": 60602,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-02-27",
+    "endDate": "2025-03-13"
+  },
+  {
+    "costumeId": 60602,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-11-06",
+    "endDate": "2025-11-20"
+  },
+  {
+    "costumeId": 60602,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-02-26",
+    "endDate": "2026-03-12"
+  },
+  {
+    "costumeId": 60701,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-16",
+    "endDate": "2026-07-23"
+  },
+  {
+    "costumeId": 60701,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2023-12-06",
+    "endDate": "2023-12-20"
+  },
+  {
+    "costumeId": 60701,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2023-11-22",
+    "endDate": "2023-12-20"
+  },
+  {
+    "costumeId": 60701,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-05-08",
+    "endDate": "2025-06-05"
+  },
+  {
+    "costumeId": 60701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-03-13",
+    "endDate": "2024-03-27"
+  },
+  {
+    "costumeId": 60701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-14",
+    "endDate": "2024-08-29"
+  },
+  {
+    "costumeId": 60701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 60702,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-10-16",
+    "endDate": "2025-10-30"
+  },
+  {
+    "costumeId": 60702,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-11-22",
+    "endDate": "2023-12-06"
+  },
+  {
+    "costumeId": 60702,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-03-27",
+    "endDate": "2025-04-10"
+  },
+  {
+    "costumeId": 60702,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-09-11",
+    "endDate": "2025-09-25"
+  },
+  {
+    "costumeId": 60702,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-11-06",
+    "endDate": "2025-11-20"
+  },
+  {
+    "costumeId": 60706,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-03-27",
+    "endDate": "2024-04-10"
+  },
+  {
+    "costumeId": 60706,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-08-08",
+    "endDate": "2024-08-22"
+  },
+  {
+    "costumeId": 60706,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 60706,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-02-13",
+    "endDate": "2025-03-13"
+  },
+  {
+    "costumeId": 60706,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-04-10",
+    "endDate": "2024-04-24"
+  },
+  {
+    "costumeId": 60706,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-29",
+    "endDate": "2024-09-12"
+  },
+  {
+    "costumeId": 60801,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-01-23",
+    "endDate": "2025-02-06"
+  },
+  {
+    "costumeId": 60801,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-09-12",
+    "endDate": "2024-09-26"
+  },
+  {
+    "costumeId": 60801,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 60801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-11-08",
+    "endDate": "2023-11-22"
+  },
+  {
+    "costumeId": 60801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-06-05",
+    "endDate": "2024-06-20"
+  },
+  {
+    "costumeId": 60801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-02-13",
+    "endDate": "2025-02-27"
+  },
+  {
+    "costumeId": 60801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-16"
+  },
+  {
+    "costumeId": 60802,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-06-12",
+    "endDate": "2024-06-26"
+  },
+  {
+    "costumeId": 60802,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-03-27",
+    "endDate": "2025-04-10"
+  },
+  {
+    "costumeId": 60802,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 60802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-02-28",
+    "endDate": "2024-03-13"
+  },
+  {
+    "costumeId": 60802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-07-04",
+    "endDate": "2024-07-18"
+  },
+  {
+    "costumeId": 60802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-16",
+    "endDate": "2025-01-31"
+  },
+  {
+    "costumeId": 60802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-04-10",
+    "endDate": "2025-04-24"
+  },
+  {
+    "costumeId": 60804,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-16"
+  },
+  {
+    "costumeId": 60804,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-16",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 61001,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-06-20",
+    "endDate": "2024-07-04"
+  },
+  {
+    "costumeId": 61001,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-01-03",
+    "endDate": "2024-01-31"
+  },
+  {
+    "costumeId": 61001,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-08-28",
+    "endDate": "2025-09-25"
+  },
+  {
+    "costumeId": 61001,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 61001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-07-05",
+    "endDate": "2023-07-19"
+  },
+  {
+    "costumeId": 61001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-02-13",
+    "endDate": "2025-02-27"
+  },
+  {
+    "costumeId": 61001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2025-12-30"
+  },
+  {
+    "costumeId": 61002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-07-05",
+    "endDate": "2023-07-26"
+  },
+  {
+    "costumeId": 61002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-01-03",
+    "endDate": "2024-01-17"
+  },
+  {
+    "costumeId": 61002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-07-18",
+    "endDate": "2024-08-01"
+  },
+  {
+    "costumeId": 61002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-01-02",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 61002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-03-26",
+    "endDate": "2026-04-09"
+  },
+  {
+    "costumeId": 61002,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 61002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-07-19",
+    "endDate": "2023-08-02"
+  },
+  {
+    "costumeId": 61002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-17",
+    "endDate": "2024-01-31"
+  },
+  {
+    "costumeId": 61002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-06-20",
+    "endDate": "2024-07-04"
+  },
+  {
+    "costumeId": 61002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-01",
+    "endDate": "2024-08-14"
+  },
+  {
+    "costumeId": 61002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-16",
+    "endDate": "2025-01-31"
+  },
+  {
+    "costumeId": 61002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-04-23"
+  },
+  {
+    "costumeId": 61003,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-08-13",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 61003,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-08-27",
+    "endDate": "2026-09-10"
+  },
+  {
+    "costumeId": 61092,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-03-26",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 61101,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-11-14",
+    "endDate": "2024-11-28"
+  },
+  {
+    "costumeId": 61101,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-09-10",
+    "endDate": "2026-09-23"
+  },
+  {
+    "costumeId": 61101,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-09-25",
+    "endDate": "2025-10-10"
+  },
+  {
+    "costumeId": 61101,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-10-17",
+    "endDate": "2024-11-14"
+  },
+  {
+    "costumeId": 61101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-07-05",
+    "endDate": "2023-07-19"
+  },
+  {
+    "costumeId": 61101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-12-20",
+    "endDate": "2024-01-03"
+  },
+  {
+    "costumeId": 61101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-05-08",
+    "endDate": "2024-05-22"
+  },
+  {
+    "costumeId": 61101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-12-05",
+    "endDate": "2024-12-17"
+  },
+  {
+    "costumeId": 61101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-05-22",
+    "endDate": "2025-06-05"
+  },
+  {
+    "costumeId": 61101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 61102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-07-05",
+    "endDate": "2023-07-26"
+  },
+  {
+    "costumeId": 61102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-05-15",
+    "endDate": "2024-05-29"
+  },
+  {
+    "costumeId": 61102,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-08-28",
+    "endDate": "2025-09-25"
+  },
+  {
+    "costumeId": 61102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-07-19",
+    "endDate": "2023-08-02"
+  },
+  {
+    "costumeId": 61102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-03",
+    "endDate": "2024-01-17"
+  },
+  {
+    "costumeId": 61102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-06-05",
+    "endDate": "2024-06-20"
+  },
+  {
+    "costumeId": 61102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-30",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 61102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-03"
+  },
+  {
+    "costumeId": 61103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2025-12-30"
+  },
+  {
+    "costumeId": 61103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 61103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-30",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 61103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-09-23",
+    "endDate": "2026-10-08"
+  },
+  {
+    "costumeId": 61302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-12-06",
+    "endDate": "2023-12-20"
+  },
+  {
+    "costumeId": 61302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-04-10",
+    "endDate": "2024-04-24"
+  },
+  {
+    "costumeId": 61302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-09-26",
+    "endDate": "2024-10-02"
+  },
+  {
+    "costumeId": 61302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-05-01",
+    "endDate": "2025-05-15"
+  },
+  {
+    "costumeId": 61302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-08-13",
+    "endDate": "2026-09-10"
+  },
+  {
+    "costumeId": 61302,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-02-13",
+    "endDate": "2025-02-27"
+  },
+  {
+    "costumeId": 61302,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-05-07",
+    "endDate": "2026-06-04"
+  },
+  {
+    "costumeId": 61302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-12-20",
+    "endDate": "2024-01-03"
+  },
+  {
+    "costumeId": 61302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-04-24",
+    "endDate": "2024-05-08"
+  },
+  {
+    "costumeId": 61302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-05-22",
+    "endDate": "2025-06-05"
+  },
+  {
+    "costumeId": 61302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-09-10",
+    "endDate": "2026-09-23"
+  },
+  {
+    "costumeId": 61305,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free after finishing the 1st Anniversary event.",
+    "startDate": "2024-06-19",
+    "endDate": "2024-07-31"
+  },
+  {
+    "costumeId": 61305,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free after finishing the reintroduced 1st Anniversary event.",
+    "startDate": "2025-06-18",
+    "endDate": null
+  },
+  {
+    "costumeId": 61306,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-16",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 61306,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-13"
+  },
+  {
+    "costumeId": 61392,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-08-13",
+    "endDate": "2026-09-10"
+  },
+  {
+    "costumeId": 61402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-10-25",
+    "endDate": "2023-11-08"
+  },
+  {
+    "costumeId": 61402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 61402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-03-12",
+    "endDate": "2026-04-09"
+  },
+  {
+    "costumeId": 61402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-31"
+  },
+  {
+    "costumeId": 61402,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-07-31",
+    "endDate": "2025-08-14"
+  },
+  {
+    "costumeId": 61402,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 61402,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-03-27",
+    "endDate": "2024-04-24"
+  },
+  {
+    "costumeId": 61402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-11-08",
+    "endDate": "2023-11-22"
+  },
+  {
+    "costumeId": 61402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-07-18",
+    "endDate": "2024-08-01"
+  },
+  {
+    "costumeId": 61402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-02",
+    "endDate": "2024-10-17"
+  },
+  {
+    "costumeId": 61402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-01-29"
+  },
+  {
+    "costumeId": 61402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-04-23"
+  },
+  {
+    "costumeId": 61404,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-07-03",
+    "endDate": "2025-07-17"
+  },
+  {
+    "costumeId": 61404,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-17",
+    "endDate": "2025-07-31"
+  },
+  {
+    "costumeId": 61404,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-30",
+    "endDate": "2026-01-15"
+  },
+  {
+    "costumeId": 61492,
+    "type": "custom",
+    "description": "Available to purchase from a Lucky Draw for a limited time.",
+    "startDate": "2025-12-15",
+    "endDate": "2026-01-14"
+  },
+  {
+    "costumeId": 61492,
+    "type": "custom",
+    "description": "Available to purchase from a Lucky Draw for a limited time.",
+    "startDate": "2026-03-11",
+    "endDate": "2026-04-08"
+  },
+  {
+    "costumeId": 65102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-11-29",
+    "endDate": "2023-12-13"
+  },
+  {
+    "costumeId": 65102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-09-19",
+    "endDate": "2024-09-26"
+  },
+  {
+    "costumeId": 65102,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-03-13",
+    "endDate": "2025-03-27"
+  },
+  {
+    "costumeId": 65102,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-05-07"
+  },
+  {
+    "costumeId": 65102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-12-20",
+    "endDate": "2024-01-03"
+  },
+  {
+    "costumeId": 65102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-11-21",
+    "endDate": "2024-12-05"
+  },
+  {
+    "costumeId": 65102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-31",
+    "endDate": "2025-08-14"
+  },
+  {
+    "costumeId": 65102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-08-13",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 65103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-01-17",
+    "endDate": "2024-01-31"
+  },
+  {
+    "costumeId": 65103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 65103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-31"
+  },
+  {
+    "costumeId": 65103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-31",
+    "endDate": "2024-02-14"
+  },
+  {
+    "costumeId": 65103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-07-04",
+    "endDate": "2024-07-18"
+  },
+  {
+    "costumeId": 65103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-05-22",
+    "endDate": "2025-06-05"
+  },
+  {
+    "costumeId": 65103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-10-23",
+    "endDate": "2025-11-06"
+  },
+  {
+    "costumeId": 65103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-08-27",
+    "endDate": "2026-09-10"
+  },
+  {
+    "costumeId": 65193,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 65802,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-12-13",
+    "endDate": "2023-12-27"
+  },
+  {
+    "costumeId": 65802,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-23",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 65802,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-07-03",
+    "endDate": "2025-07-31"
+  },
+  {
+    "costumeId": 65802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-03",
+    "endDate": "2024-01-17"
+  },
+  {
+    "costumeId": 65802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-05-08",
+    "endDate": "2024-05-22"
+  },
+  {
+    "costumeId": 65802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-31",
+    "endDate": "2024-11-21"
+  },
+  {
+    "costumeId": 65802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-13"
+  },
+  {
+    "costumeId": 66401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-10-11",
+    "endDate": "2023-10-25"
+  },
+  {
+    "costumeId": 66401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-07-11",
+    "endDate": "2024-07-25"
+  },
+  {
+    "costumeId": 66401,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-04-24",
+    "endDate": "2024-05-08"
+  },
+  {
+    "costumeId": 66401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-10-25",
+    "endDate": "2023-11-08"
+  },
+  {
+    "costumeId": 66401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-01",
+    "endDate": "2024-08-14"
+  },
+  {
+    "costumeId": 66401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-10-23",
+    "endDate": "2025-11-06"
+  },
+  {
+    "costumeId": 66402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-08-16",
+    "endDate": "2023-08-30"
+  },
+  {
+    "costumeId": 66402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-04-17",
+    "endDate": "2024-05-01"
+  },
+  {
+    "costumeId": 66402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-08-07",
+    "endDate": "2025-08-21"
+  },
+  {
+    "costumeId": 66402,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-02-13",
+    "endDate": "2025-03-13"
+  },
+  {
+    "costumeId": 66402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-30",
+    "endDate": "2023-09-13"
+  },
+  {
+    "costumeId": 66402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-31",
+    "endDate": "2024-02-14"
+  },
+  {
+    "costumeId": 66402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-05-08",
+    "endDate": "2024-05-22"
+  },
+  {
+    "costumeId": 66402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-08-28",
+    "endDate": "2025-09-11"
+  },
+  {
+    "costumeId": 66403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-09-20",
+    "endDate": "2023-10-04"
+  },
+  {
+    "costumeId": 66403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-10-23",
+    "endDate": "2025-11-06"
+  },
+  {
+    "costumeId": 66403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-10-11",
+    "endDate": "2023-10-25"
+  },
+  {
+    "costumeId": 66403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-29",
+    "endDate": "2024-09-12"
+  },
+  {
+    "costumeId": 66403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-11-06",
+    "endDate": "2025-11-20"
+  },
+  {
+    "costumeId": 66801,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-05-01",
+    "endDate": "2024-05-15"
+  },
+  {
+    "costumeId": 66801,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-02"
+  },
+  {
+    "costumeId": 66801,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 66801,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-08-29",
+    "endDate": "2024-10-02"
+  },
+  {
+    "costumeId": 66801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-05-22",
+    "endDate": "2024-06-05"
+  },
+  {
+    "costumeId": 66802,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-04-24",
+    "endDate": "2024-05-08"
+  },
+  {
+    "costumeId": 66802,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-11-28",
+    "endDate": "2024-12-12"
+  },
+  {
+    "costumeId": 66802,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-11-13",
+    "endDate": "2025-11-27"
+  },
+  {
+    "costumeId": 66802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-05-08",
+    "endDate": "2024-05-22"
+  },
+  {
+    "costumeId": 66802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-02"
+  },
+  {
+    "costumeId": 66802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-03",
+    "endDate": "2025-07-17"
+  },
+  {
+    "costumeId": 66802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-04",
+    "endDate": "2025-12-16"
+  },
+  {
+    "costumeId": 66802,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-03-12",
+    "endDate": "2026-03-26"
+  },
+  {
+    "costumeId": 66803,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-06-26",
+    "endDate": "2025-07-10"
+  },
+  {
+    "costumeId": 66803,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-17",
+    "endDate": "2025-07-31"
+  },
+  {
+    "costumeId": 66803,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-16",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 66902,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-09-25",
+    "endDate": "2023-10-11"
+  },
+  {
+    "costumeId": 66902,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-04-10",
+    "endDate": "2025-04-24"
+  },
+  {
+    "costumeId": 66902,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-10-02",
+    "endDate": "2024-10-31"
+  },
+  {
+    "costumeId": 66902,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-10-11",
+    "endDate": "2023-10-25"
+  },
+  {
+    "costumeId": 66902,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-03-13",
+    "endDate": "2024-03-27"
+  },
+  {
+    "costumeId": 66902,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-06-19",
+    "endDate": "2025-07-03"
+  },
+  {
+    "costumeId": 66906,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-03-20",
+    "endDate": "2024-04-03"
+  },
+  {
+    "costumeId": 66906,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 66906,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-04-10",
+    "endDate": "2024-04-24"
+  },
+  {
+    "costumeId": 66906,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-31",
+    "endDate": "2024-11-21"
+  },
+  {
+    "costumeId": 66906,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-05-22",
+    "endDate": "2025-06-05"
+  },
+  {
+    "costumeId": 66907,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-30",
+    "endDate": "2026-08-13"
+  },
+  {
+    "costumeId": 66907,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-08-13",
+    "endDate": "2026-08-27"
+  },
+  {
+    "costumeId": 67002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-10-11",
+    "endDate": "2023-10-25"
+  },
+  {
+    "costumeId": 67002,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-01-08",
+    "endDate": "2026-01-22"
+  },
+  {
+    "costumeId": 67002,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-01-16",
+    "endDate": "2025-01-31"
+  },
+  {
+    "costumeId": 67002,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-04-10",
+    "endDate": "2024-05-08"
+  },
+  {
+    "costumeId": 67002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-10-25",
+    "endDate": "2023-11-08"
+  },
+  {
+    "costumeId": 67002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-12-05",
+    "endDate": "2024-12-17"
+  },
+  {
+    "costumeId": 67002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-10-23",
+    "endDate": "2025-11-06"
+  },
+  {
+    "costumeId": 67002,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-01-29",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 67003,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-01-31",
+    "endDate": "2024-02-14"
+  },
+  {
+    "costumeId": 67003,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 67003,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-02-14",
+    "endDate": "2024-02-28"
+  },
+  {
+    "costumeId": 67003,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-04-24",
+    "endDate": "2024-05-08"
+  },
+  {
+    "costumeId": 67003,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-29",
+    "endDate": "2024-09-12"
+  },
+  {
+    "costumeId": 67003,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-16",
+    "endDate": "2025-01-31"
+  },
+  {
+    "costumeId": 67003,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-01-29"
+  },
+  {
+    "costumeId": 67004,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-01-16",
+    "endDate": "2025-01-31"
+  },
+  {
+    "costumeId": 67004,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-01-22",
+    "endDate": "2026-02-05"
+  },
+  {
+    "costumeId": 67004,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-30"
+  },
+  {
+    "costumeId": 67004,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-31",
+    "endDate": "2025-02-13"
+  },
+  {
+    "costumeId": 67004,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-02-12",
+    "endDate": "2026-02-26"
+  },
+  {
+    "costumeId": 67101,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-02-28",
+    "endDate": "2024-03-13"
+  },
+  {
+    "costumeId": 67101,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-07-17",
+    "endDate": "2025-07-31"
+  },
+  {
+    "costumeId": 67101,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-08-28",
+    "endDate": "2025-09-11"
+  },
+  {
+    "costumeId": 67101,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-11-14",
+    "endDate": "2024-12-17"
+  },
+  {
+    "costumeId": 67101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-03-13",
+    "endDate": "2024-03-27"
+  },
+  {
+    "costumeId": 67101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-31",
+    "endDate": "2025-08-14"
+  },
+  {
+    "costumeId": 67102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-01-24",
+    "endDate": "2024-02-07"
+  },
+  {
+    "costumeId": 67102,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2025-03-13",
+    "endDate": "2025-04-10"
+  },
+  {
+    "costumeId": 67102,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2024-07-04",
+    "endDate": "2024-08-01"
+  },
+  {
+    "costumeId": 67102,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-02-12",
+    "endDate": "2026-03-12"
+  },
+  {
+    "costumeId": 67102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-02-14",
+    "endDate": "2024-02-28"
+  },
+  {
+    "costumeId": 67103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-10-23",
+    "endDate": "2025-11-06"
+  },
+  {
+    "costumeId": 67103,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-10-22",
+    "endDate": "2026-11-19"
+  },
+  {
+    "costumeId": 67103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-11-06",
+    "endDate": "2025-11-20"
+  },
+  {
+    "costumeId": 67103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-06-18",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 67104,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-06-18",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 67104,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-16"
+  },
+  {
+    "costumeId": 67201,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-06-20",
+    "endDate": "2024-07-04"
+  },
+  {
+    "costumeId": 67201,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-06-05",
+    "endDate": "2025-06-19"
+  },
+  {
+    "costumeId": 67201,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-05-14",
+    "endDate": "2026-05-28"
+  },
+  {
+    "costumeId": 67201,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 67201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-07-04",
+    "endDate": "2024-07-18"
+  },
+  {
+    "costumeId": 67201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-12-05",
+    "endDate": "2024-12-17"
+  },
+  {
+    "costumeId": 67201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-06-19",
+    "endDate": "2025-07-03"
+  },
+  {
+    "costumeId": 67201,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-06-18"
+  },
+  {
+    "costumeId": 67202,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-12-05",
+    "endDate": "2024-12-17"
+  },
+  {
+    "costumeId": 67202,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2025-12-30"
+  },
+  {
+    "costumeId": 67202,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 67202,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-02"
+  },
+  {
+    "costumeId": 67202,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-06-05",
+    "endDate": "2025-06-19"
+  },
+  {
+    "costumeId": 67202,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-11-20",
+    "endDate": "2025-12-04"
+  },
+  {
+    "costumeId": 67203,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-03"
+  },
+  {
+    "costumeId": 67203,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 67301,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-07-25",
+    "endDate": "2024-08-08"
+  },
+  {
+    "costumeId": 67301,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 67301,
+    "type": "goldenThread",
+    "description": null,
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 67301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-08-14",
+    "endDate": "2024-08-29"
+  },
+  {
+    "costumeId": 67301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-05-08",
+    "endDate": "2025-05-22"
+  },
+  {
+    "costumeId": 67301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-12-16",
+    "endDate": "2025-12-30"
+  },
+  {
+    "costumeId": 67301,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-03"
+  },
+  {
+    "costumeId": 67302,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-09-12",
+    "endDate": "2024-09-26"
+  },
+  {
+    "costumeId": 67302,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2025-07-03",
+    "endDate": "2025-07-17"
+  },
+  {
+    "costumeId": 67302,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-02",
+    "endDate": "2024-10-17"
+  },
+  {
+    "costumeId": 67303,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-12-17",
+    "endDate": "2025-01-02"
+  },
+  {
+    "costumeId": 67303,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-12-23",
+    "endDate": "2026-01-08"
+  },
+  {
+    "costumeId": 67303,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-02",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 67303,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-08-28",
+    "endDate": "2025-09-11"
+  },
+  {
+    "costumeId": 67303,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-01-29"
+  },
+  {
+    "costumeId": 67401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-08-29",
+    "endDate": "2024-09-19"
+  },
+  {
+    "costumeId": 67401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-07-31",
+    "endDate": "2025-08-14"
+  },
+  {
+    "costumeId": 67401,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 67401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-02",
+    "endDate": "2024-10-17"
+  },
+  {
+    "costumeId": 67401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-08-14",
+    "endDate": "2025-08-28"
+  },
+  {
+    "costumeId": 67401,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-16"
+  },
+  {
+    "costumeId": 67402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-11-21",
+    "endDate": "2024-12-05"
+  },
+  {
+    "costumeId": 67402,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-04-03",
+    "endDate": "2025-04-17"
+  },
+  {
+    "costumeId": 67402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-12-05",
+    "endDate": "2024-12-17"
+  },
+  {
+    "costumeId": 67402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-04-24",
+    "endDate": "2025-05-08"
+  },
+  {
+    "costumeId": 67402,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-03-12",
+    "endDate": "2026-03-26"
+  },
+  {
+    "costumeId": 67403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-03-27",
+    "endDate": "2025-04-10"
+  },
+  {
+    "costumeId": 67403,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-03-05",
+    "endDate": "2026-03-19"
+  },
+  {
+    "costumeId": 67403,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-04-23"
+  },
+  {
+    "costumeId": 67403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-04-10",
+    "endDate": "2025-04-24"
+  },
+  {
+    "costumeId": 67403,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-03-26",
+    "endDate": "2026-04-09"
+  },
+  {
+    "costumeId": 67491,
+    "type": "custom",
+    "description": "Available to purchase for a limited time.",
+    "startDate": "2026-06-04",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 67502,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-11-07",
+    "endDate": "2024-11-21"
+  },
+  {
+    "costumeId": 67502,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-05-29",
+    "endDate": "2025-06-12"
+  },
+  {
+    "costumeId": 67502,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-31"
+  },
+  {
+    "costumeId": 67502,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-04-10",
+    "endDate": "2025-05-08"
+  },
+  {
+    "costumeId": 67502,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-11-21",
+    "endDate": "2024-12-05"
+  },
+  {
+    "costumeId": 67502,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-06-19",
+    "endDate": "2025-07-03"
+  },
+  {
+    "costumeId": 67502,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-01-29",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 67502,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-06-18"
+  },
+  {
+    "costumeId": 67503,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-01-02",
+    "endDate": "2025-01-16"
+  },
+  {
+    "costumeId": 67503,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-09-18",
+    "endDate": "2025-10-02"
+  },
+  {
+    "costumeId": 67503,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-01-16",
+    "endDate": "2025-01-31"
+  },
+  {
+    "costumeId": 67503,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 67503,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 67504,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-07-02"
+  },
+  {
+    "costumeId": 67592,
+    "type": "custom",
+    "description": "Available to purchase from a Lucky Draw for a limited time.",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-31"
+  },
+  {
+    "costumeId": 67601,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-04-10",
+    "endDate": "2025-04-24"
+  },
+  {
+    "costumeId": 67601,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-01-29"
+  },
+  {
+    "costumeId": 67601,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-04-24",
+    "endDate": "2025-05-08"
+  },
+  {
+    "costumeId": 67601,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-23"
+  },
+  {
+    "costumeId": 67603,
+    "type": "banner",
+    "description": null,
+    "startDate": "2025-06-19",
+    "endDate": "2025-07-03"
+  },
+  {
+    "costumeId": 67603,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-07-03",
+    "endDate": "2025-07-17"
+  },
+  {
+    "costumeId": 67604,
+    "type": "custom",
+    "description": "6 copies (up to +5) obtained for free after finishing the 2.5th Anniversary event.",
+    "startDate": "2025-12-16",
+    "endDate": null
+  },
+  {
+    "costumeId": 67701,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 67701,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-02-12",
+    "endDate": "2026-02-26"
+  },
+  {
+    "costumeId": 67702,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 67702,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-02-12",
+    "endDate": "2026-02-26"
+  },
+  {
+    "costumeId": 67801,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-03-26",
+    "endDate": "2026-04-09"
+  },
+  {
+    "costumeId": 67801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-04-09",
+    "endDate": "2026-04-23"
+  },
+  {
+    "costumeId": 67801,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-10-22",
+    "endDate": "2026-11-05"
+  },
+  {
+    "costumeId": 67803,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-05-21",
+    "endDate": "2026-06-04"
+  },
+  {
+    "costumeId": 67803,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-06-04",
+    "endDate": "2026-06-18"
+  },
+  {
+    "costumeId": 67804,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 67901,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-08-27",
+    "endDate": "2026-09-10"
+  },
+  {
+    "costumeId": 67901,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-09-10",
+    "endDate": "2026-09-23"
+  },
+  {
+    "costumeId": 67902,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-10-22",
+    "endDate": "2026-11-05"
+  },
+  {
+    "costumeId": 67902,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-11-05",
+    "endDate": "2026-11-19"
+  },
+  {
+    "costumeId": 68001,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-11-05",
+    "endDate": "2026-11-19"
+  },
+  {
+    "costumeId": 68001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-03"
+  },
+  {
+    "costumeId": 68001,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-17"
+  },
+  {
+    "costumeId": 100501,
+    "type": "custom",
+    "description": "1 copy obtained for free after starting the Knight of Blood pack.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 101101,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-10-24",
+    "endDate": "2024-11-07"
+  },
+  {
+    "costumeId": 101101,
+    "type": "characterPass",
+    "description": null,
+    "startDate": "2024-08-14",
+    "endDate": "2024-08-29"
+  },
+  {
+    "costumeId": 101101,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2025-10-23",
+    "endDate": "2025-11-20"
+  },
+  {
+    "costumeId": 101101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-16",
+    "endDate": "2023-08-30"
+  },
+  {
+    "costumeId": 101101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-17",
+    "endDate": "2024-01-31"
+  },
+  {
+    "costumeId": 101101,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-11-21",
+    "endDate": "2024-12-05"
+  },
+  {
+    "costumeId": 101102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2023-07-19",
+    "endDate": "2023-08-02"
+  },
+  {
+    "costumeId": 101102,
+    "type": "banner",
+    "description": null,
+    "startDate": "2026-07-02",
+    "endDate": "2026-07-09"
+  },
+  {
+    "costumeId": 101102,
+    "type": "mirrorWars",
+    "description": null,
+    "startDate": "2026-01-15",
+    "endDate": "2026-02-12"
+  },
+  {
+    "costumeId": 101102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2023-08-02",
+    "endDate": "2023-08-16"
+  },
+  {
+    "costumeId": 101102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-01-03",
+    "endDate": "2024-01-17"
+  },
+  {
+    "costumeId": 101102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-10-31",
+    "endDate": "2024-11-21"
+  },
+  {
+    "costumeId": 101102,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-06-05",
+    "endDate": "2025-06-19"
+  },
+  {
+    "costumeId": 101103,
+    "type": "banner",
+    "description": null,
+    "startDate": "2024-10-31",
+    "endDate": "2024-11-14"
+  },
+  {
+    "costumeId": 101103,
+    "type": "custom",
+    "description": "Can be chosen as an option from the Recommended Costume Selective Ticket.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 101103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2024-11-21",
+    "endDate": "2024-12-05"
+  },
+  {
+    "costumeId": 101103,
+    "type": "powderOfHope",
+    "description": null,
+    "startDate": "2025-03-27",
+    "endDate": "2025-04-10"
+  },
+  {
+    "costumeId": 103201,
+    "type": "custom",
+    "description": "1 copy obtained for free after starting the Knight of Blood pack.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 103301,
+    "type": "custom",
+    "description": "1 copy obtained for free after starting the Knight of Blood pack.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 103401,
+    "type": "custom",
+    "description": "1 copy obtained for free after starting the Knight of Blood pack.",
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "costumeId": 103501,
+    "type": "custom",
+    "description": "1 copy obtained for free after starting the Knight of Blood pack.",
+    "startDate": null,
+    "endDate": null
+  }
+]
