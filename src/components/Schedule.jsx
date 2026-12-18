@@ -5,6 +5,7 @@ import { formatScheduleDate, formatScheduleDateRange } from "../utils/scheduleDa
 
 import imgDrawTicket from "../assets/icon/drawticket.png"
 import imgPowder from "../assets/icon/powder.png"
+import imgNew from "../assets/icon/new_banner_small.png"
 
 const costumeIcons = import.meta.glob("../assets/illust/illust_inven_char*.png", {
   eager: true,
@@ -419,7 +420,10 @@ const BannerAvailabilityTimeline = ({ entries, costumes, powderEntries, onSelect
                 )}
                 <Stack spacing={0.45} sx={{ minWidth: 0 }}>
                   <Typography sx={{ color: "text.primary", fontWeight: 700, lineHeight: 1.25 }}>
-                    {name}
+                    {name} 
+                    {entry?.new && (
+                      <img src={imgNew} style={{ display: "inline-block", width: 32, objectFit: "contain", marginLeft: 5 }}/>
+                    )}
                   </Typography>
                   {costume?.charName && (
                     <Typography variant="caption" color="text.secondary">

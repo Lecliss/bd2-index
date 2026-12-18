@@ -7,7 +7,8 @@
         "isRerun": false,
         "isLimited": true,
         "startDate": "2026-12-03",
-        "endDate": "2026-12-31"
+        "endDate": "2026-12-31",
+        "new": true
     },
     {
         "type": "banner",
@@ -47,7 +48,8 @@
         "isRerun": false,
         "isLimited": false,
         "startDate": "2026-12-17",
-        "endDate": "2027-01-14"
+        "endDate": "2027-01-14",
+        "new": true
     },
     {
         "type": "banner",
@@ -179,7 +181,8 @@
         "isRerun": false,
         "isLimited": false,
         "startDate": "2026-12-31",
-        "endDate": "2027-01-14"
+        "endDate": "2027-01-14",
+        "new": true
     },
     {
         "type": "banner",
@@ -187,7 +190,8 @@
         "isRerun": false,
         "isLimited": false,
         "startDate": "2027-01-14",
-        "endDate": "2027-01-28"
+        "endDate": "2027-01-28",
+        "new": true
     },
     {
         "type": "banner",
