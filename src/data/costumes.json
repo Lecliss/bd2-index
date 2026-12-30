@@ -1296,7 +1296,7 @@
         "charName": "Blade",
         "damageType": "Physical",
         "element": "Darkness",
-        "roles": ["dps"],
+        "roles": ["dps", "counter"],
 		"ratingFH": 3,
 		"ratingGR": 2,
 		"ratingLN": 1,

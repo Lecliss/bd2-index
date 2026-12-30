@@ -1,6 +1,7 @@
 import { useState } from "react"
-import { Box, Button, Dialog, DialogActions, DialogContent, DialogTitle, IconButton, Stack, Typography } from "@mui/material"
+import { Box, Button, Chip, Dialog, DialogActions, DialogContent, DialogTitle, IconButton, Stack, Tooltip, Typography } from "@mui/material"
 import HistoryIcon from "@mui/icons-material/History"
+import InfoOutlinedIcon from "@mui/icons-material/InfoOutlined"
 
 import imgRankA from "../assets/icon/rank_a.png"
 import imgRankB from "../assets/icon/rank_b.png"
@@ -26,6 +27,7 @@ import imgMirrorWars from "../assets/icon/medal.png"
 import imgCustom from "../assets/icon/slime.png"
 import history from "../data/history.json"
 import { getAverageCostumeRating, getRatingDescription, getRatingTier, ratingCategories } from "../utils/costumeRatings"
+import { tags } from "../utils/tags"
 
 const fullCostumeImages = import.meta.glob("../assets/full/Costume_*.png", {
   eager: true,
@@ -126,9 +128,42 @@ export const CostumeDetailsDialog = ({ costume, onClose, actionLabel = "pull" })
     >
       <DialogTitle
         id="costume-details-title"
-        sx={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 2 }}
+        sx={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 1.5 }}
       >
-        <span>{costume.name} {costume.charName}</span>
+        <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: "center", flexWrap: "wrap", minWidth: 0 }}>
+          <Typography component="span" variant="h6" sx={{ fontWeight: 700 }}>
+            {costume.name} {costume.charName}
+          </Typography>
+          {costume.roles?.map((role) => {
+            const tag = tags.find(({ field }) => field === role)
+            if (!tag) {
+              return null
+            }
+
+            const color = tag.mode === "pvp" ? "#c4b5fd" : "#7dd3fc"
+
+            return (
+              <Tooltip key={tag.field} title={tag.description} arrow>
+                <Chip
+                  label={
+                    <Stack direction="row" spacing={0.5} sx={{ alignItems: "center", cursor: "default" }}>
+                      <span>{tag.label}</span>
+                      <InfoOutlinedIcon sx={{ fontSize: 15 }} />
+                    </Stack>
+                  }
+                  size="small"
+                    tabIndex={0}
+                  sx={{
+                    color,
+                    border: `1px solid ${color}55`,
+                    backgroundColor: `${color}14`,
+                    "& .MuiChip-label": { px: 1 },
+                  }}
+                />
+              </Tooltip>
+            )
+          })}
+        </Stack>
         <Button
           startIcon={<HistoryIcon />}
           onClick={() => setAvailabilityOpen(true)}
