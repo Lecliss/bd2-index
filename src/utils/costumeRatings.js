@@ -9,12 +9,12 @@ export const ratingCategories = [
 
 export const ratingTiers = [
   { label: "C", minimum: 1, color: "#008c38", description: "Skip" },
-  { label: "C+", minimum: 1.5, color: "#00e65c", description: "Very niche" },
-  { label: "B", minimum: 2, color: "#1f5ecc", description: "Optional" },
-  { label: "B+", minimum: 2.5, color: "#5291ff", description: "Decent choice" },
-  { label: "A", minimum: 3, color: "#f040e7", description: "Recommended" },
-  { label: "A+", minimum: 3.5, color: "#f063e9", description: "Highly recommended" },
-  { label: "S", minimum: 3.75, color: "#fad60c", description: "Must have" },
+  { label: "C+", minimum: 1.875, color: "#00e65c", description: "Very niche" },
+  { label: "B", minimum: 2.5, color: "#1f5ecc", description: "Optional" },
+  { label: "B+", minimum: 3.125, color: "#5291ff", description: "Decent choice" },
+  { label: "A", minimum: 3.75, color: "#f040e7", description: "Recommended" },
+  { label: "A+", minimum: 4.375, color: "#f063e9", description: "Highly recommended" },
+  { label: "S", minimum: 4.6875, color: "#fad60c", description: "Must have" },
 ]
 
 const defaultRatingDescriptions = {
@@ -27,10 +27,10 @@ const defaultRatingDescriptions = {
 export const ratingDescriptions = {
   default: defaultRatingDescriptions,
   all: {
-    4: "Average rating of 3.75 / 4 or higher across all modes.",
-    3: "Average rating of 3 / 4 or higher across all modes.",
-    2: "Average rating of 2 / 4 or higher across all modes.",
-    1: "Average rating of 1 / 4 or higher across all modes."
+    4: "Average rating of 4.7 / 5 or higher across all modes.",
+    3: "Average rating of 3.75 / 5 or higher across all modes.",
+    2: "Average rating of 2.5 / 5 or higher across all modes.",
+    1: "Average rating of 1 / 5 or higher across all modes."
   },
   pvp: {
     4: "Excellent: Sees constant play across both Mirror Wars and Golden Colosseum. Usually must pull for PvP.",
@@ -95,10 +95,17 @@ export const getAverageCostumeRating = (costume, mode = "all") => {
     .map(({ field }) => costume[field])
     .filter((rating) => typeof rating === "number" && Number.isFinite(rating))
 
-  return ratings.length
-    ? ratings.reduce((total, rating) => total + rating, 0) / ratings.length
+  const avgRating = ratings.length
+    ? ratings.reduce((total, rating) => total + rating * 1.25, 0) / ratings.length
     : null
+  
+  return avgRating === 1.25
+    ? 1
+    : avgRating
 }
+
+export const formatCostumeRating = (rating) =>
+  Number.isFinite(rating) ? String(Number(rating.toFixed(1))) : ""
 
 export const getRatingTier = (rating) => {
   if (typeof rating !== "number" || !Number.isFinite(rating)) {

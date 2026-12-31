@@ -2,6 +2,8 @@ import { useState } from "react"
 import { Box, Button, Chip, Dialog, DialogActions, DialogContent, DialogTitle, IconButton, Stack, Tooltip, Typography } from "@mui/material"
 import HistoryIcon from "@mui/icons-material/History"
 import InfoOutlinedIcon from "@mui/icons-material/InfoOutlined"
+import StarIcon from "@mui/icons-material/Star"
+import StarBorderIcon from "@mui/icons-material/StarBorder"
 
 import imgRankA from "../assets/icon/rank_a.png"
 import imgRankB from "../assets/icon/rank_b.png"
@@ -26,7 +28,7 @@ import imgBanner from "../assets/icon/drawticket.png"
 import imgMirrorWars from "../assets/icon/medal.png"
 import imgCustom from "../assets/icon/slime.png"
 import history from "../data/history.json"
-import { getAverageCostumeRating, getRatingDescription, getRatingTier, ratingCategories } from "../utils/costumeRatings"
+import { formatCostumeRating, getAverageCostumeRating, getRatingDescription, getRatingTier, ratingCategories } from "../utils/costumeRatings"
 import { tags } from "../utils/tags"
 
 const fullCostumeImages = import.meta.glob("../assets/full/Costume_*.png", {
@@ -45,9 +47,37 @@ const ratingImages = {
 const AverageRatingSymbol = ({ rating }) => {
   const tier = getRatingTier(rating)
   return tier
-    ? <Typography component="span" sx={{ color: tier.color, display: "inline", fontWeight: 700 }}><big>{tier.label} / {tier.description}</big></Typography>
+    ? <Typography component="span" sx={{ color: tier.color, display: "inline", fontWeight: 700 }}><big>→ {tier.label} / {tier.description}</big></Typography>
     : null
 }
+
+const StarRating = ({ rating }) => (
+  <Stack direction="row" spacing={0.75} sx={{ alignItems: "center" }}>
+    <Stack
+      direction="row"
+      role="img"
+      aria-label={`${formatCostumeRating(rating)} Stars`}
+      sx={{ color: "#facc15" }}
+    >
+      {Array.from({ length: 5 }, (_, index) => {
+        const fill = Math.min(1, Math.max(0, rating - index))
+        return (
+          <Box key={index} sx={{ position: "relative", width: 20, height: 20 }}>
+            <StarBorderIcon sx={{ position: "absolute", inset: 0, fontSize: 20, color: "rgba(250, 204, 21, 0.55)" }} />
+            {fill > 0 && (
+              <Box sx={{ position: "absolute", inset: "0 auto 0 0", width: `${fill * 100}%`, overflow: "hidden" }}>
+                <StarIcon sx={{ display: "block", width: 20, height: 20, maxWidth: "none" }} />
+              </Box>
+            )}
+          </Box>
+        )
+      })}
+    </Stack>
+    <Typography component="span" variant="body2">
+      <b>{formatCostumeRating(rating)} / 5</b>
+    </Typography>
+  </Stack>
+)
 
 const elementImages = {
   Darkness: imgElementDark,
@@ -185,12 +215,24 @@ export const CostumeDetailsDialog = ({ costume, onClose, actionLabel = "pull" })
             <Typography>Full image unavailable.</Typography>
           )}
           <Stack spacing={2} sx={{ width: { xs: "100%", sm: "auto" } }}>
-            <Typography variant="h6">
-              Ranked PvE: <b>{averageRatingPve === null ? "Not rated" : `${averageRatingPve.toFixed(1)} / 4.0`}</b> 
-              <dd>→ <AverageRatingSymbol rating={averageRatingPve} /></dd>
-              Ranked PvP: <b>{averageRatingPvp === null ? "Not rated" : `${averageRatingPvp.toFixed(1)} / 4.0`}</b>
-              <dd>→ <AverageRatingSymbol rating={averageRatingPvp} /></dd>
-            </Typography>
+            <Stack spacing={1}>
+              {[
+                { label: "Ranked PvE", rating: averageRatingPve },
+                { label: "Ranked PvP", rating: averageRatingPvp },
+              ].map(({ label, rating }) => (
+                <Box key={label}>
+                  <Typography variant="subtitle1" sx={{ fontWeight: 700 }}>{label}</Typography>
+                  {rating === null ? (
+                    <Typography color="text.secondary">Not rated</Typography>
+                  ) : (
+                    <Stack direction="column" spacing={1} useFlexGap sx={{ alignItems: "start", flexWrap: "wrap" }}>
+                      <StarRating rating={rating} />
+                      <dd><AverageRatingSymbol rating={rating} /></dd>
+                    </Stack>
+                  )}
+                </Box>
+              ))}
+            </Stack>
             <Stack spacing={1}>
               {ratingCategories.map(({ field, label }) => {
                 const rating = costume[field]

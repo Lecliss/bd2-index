@@ -1,7 +1,7 @@
 import { useState } from "react"
 import { Box, IconButton, Stack, ToggleButton, ToggleButtonGroup, Tooltip, Typography } from "@mui/material"
 import CostumeDetailsDialog from "./CostumeDetailsDialog"
-import { getAverageCostumeRating, getRatingDescription, getRatingTier, ratingTiers } from "../utils/costumeRatings"
+import { formatCostumeRating, getAverageCostumeRating, getRatingDescription, getRatingTier, ratingTiers } from "../utils/costumeRatings"
 import { tierModes } from "../utils/tierModes"
 
 const costumeIcons = import.meta.glob("../assets/illust/illust_inven_char*.png", {
@@ -68,12 +68,12 @@ const TierRow = ({ tier, costumes, mode, onSelectCostume }) => (
         return (
           <Tooltip
             key={costume.id}
-            title={`${costume.name} ${costume.charName} · ${rating.toFixed(1)} / 4`}
+            title={`${costume.name} ${costume.charName} · ${formatCostumeRating(rating)} / 5`}
             arrow
           >
             <IconButton
               onClick={() => onSelectCostume(costume)}
-              aria-label={`View ${costume.name} ${costume.charName} costume details, rated ${rating.toFixed(1)} out of 4`}
+              aria-label={`View ${costume.name} ${costume.charName} costume details, rated ${formatCostumeRating(rating)} out of 5`}
               sx={{
                 p: 0.4,
                 border: "1px solid rgba(192, 198, 220, 0.12)",
