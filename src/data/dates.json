@@ -104,7 +104,64 @@
     },
     {
         "type": "banner",
-        "costumeId": 999994,
+        "costumeId": 1206,
+        "isRerun": true,
+        "isLimited": false,
+        "startDate": "2027-01-14",
+        "endDate": "2027-01-21"
+    },
+    {
+        "type": "banner",
+        "costumeId": 60302,
+        "isRerun": true,
+        "isLimited": false,
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-28"
+    },
+    {
+        "type": "banner",
+        "costumeId": 202,
+        "isRerun": false,
+        "isLimited": false,
+        "startDate": "2027-01-28",
+        "endDate": "2027-02-04"
+    },
+    {
+        "type": "banner",
+        "costumeId": 201,
+        "isRerun": false,
+        "isLimited": false,
+        "startDate": "2027-02-04",
+        "endDate": "2027-02-11"
+    },
+    {
+        "type": "banner",
+        "costumeId": 999991,
+        "isRerun": false,
+        "isLimited": false,
+        "startDate": "2027-01-28",
+        "endDate": "2027-02-11",
+        "new": true
+    },
+    {
+        "type": "banner",
+        "costumeId": 3202,
+        "isRerun": true,
+        "isLimited": false,
+        "startDate": "2027-01-28",
+        "endDate": "2027-02-11"
+    },
+    {
+        "type": "banner",
+        "costumeId": 3401,
+        "isRerun": true,
+        "isLimited": false,
+        "startDate": "2027-01-28",
+        "endDate": "2027-02-25"
+    },
+    {
+        "type": "banner",
+        "costumeId": 60707,
         "isRerun": false,
         "isLimited": false,
         "startDate": "2026-12-31",
@@ -113,7 +170,7 @@
     },
     {
         "type": "banner",
-        "costumeId": 999995,
+        "costumeId": 60603,
         "isRerun": false,
         "isLimited": false,
         "startDate": "2027-01-14",
@@ -130,7 +187,7 @@
     },
     {
         "type": "powder",
-        "costumeId": 999994,
+        "costumeId": 60707,
         "startDate": "2027-01-14",
         "endDate": "2027-01-28"
     },
@@ -154,7 +211,7 @@
     },
     {
         "type": "powder",
-        "costumeId": 999995,
+        "costumeId": 60603,
         "startDate": "2027-01-28",
         "endDate": "2027-02-11"
     },
@@ -169,6 +226,24 @@
         "costumeId": 67303,
         "startDate": "2027-02-11",
         "endDate": "2027-02-25"
+    },
+    {
+        "type": "powder",
+        "costumeId": 3202,
+        "startDate": "2027-02-11",
+        "endDate": "2027-02-25"
+    },
+    {
+        "type": "powder",
+        "costumeId": 999991,
+        "startDate": "2027-02-11",
+        "endDate": "2027-02-25"
+    },
+    {
+        "type": "powder",
+        "costumeId": 3401,
+        "startDate": "2027-02-25",
+        "endDate": "2027-03-11"
     }
   ]
 }
